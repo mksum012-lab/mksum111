@@ -387,7 +387,7 @@
       portrait: 'captain',
       photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ny-Aalesund_IMG_6479_DASAN_korea_IPEV_france.JPG?width=640',
       searchQuery: '북극 다산과학기지 뉘올레순',
-      caption: '2002년 문을 연 우리나라의 북극 연구 기지예요! 붉은색과 흰색의 아담한 2층 목조 건물에서 세계 과학자들과 함께 연구해요.',
+      caption: '2002년 문을 연 우리나라의 북극 연구 기지예요! 실제 다산과학기지는 아담한 단층 건물이지만, 이 체험에서는 학습을 위해 1층 실험실과 2층 연구 지원실·관측 공간을 한 건물에 모아 구성했어요.',
       sourceNote: '사진 출처: Wikimedia Commons (Dasan Station, Ny-Ålesund)',
     },
     {
@@ -1054,8 +1054,8 @@
       radius: 18,
       interactRadius: 72,
       lines: [
-        '🚢 대한민국 최초의 쇄빙연구선 ‘아라온호’예요! 두꺼운 바다 얼음을 깨면서 북극과 남극 바다를 누비는 움직이는 연구소죠.',
-        '아라온호의 과학자들은 바닷물 온도와 해빙 두께를 측정하며 지구의 기후 변화를 열심히 연구하고 있답니다!',
+        '🚢 대한민국 최초의 쇄빙연구선 ‘아라온호’예요! 아라온호는 주로 척치해·동시베리아해 같은 북극해 해빙 구역에서 얼음을 깨며 바다와 기후를 연구하죠.',
+        '다산기지가 있는 스발바르 뉘올레순은 따뜻한 북대서양 해류 덕분에 여름엔 바다가 얼지 않는 항구예요. 북극해 해빙 연구 항해를 마친 아라온호 여정을 체험한 뒤, 이곳 다산과학기지에 도착했답니다!',
       ],
     },
     // --- Interactive Research Spots on the Map ---
@@ -2041,10 +2041,10 @@
           unlocked: ph.aurora,
           thumb: PORTRAITS.auroraDome,
           title: ph.aurora ? '오로라 (Aurora)' : '??? (옥상 관측 돔 미션)',
-          sub: '초록빛·보라빛 하늘 커튼',
+          sub: '초록빛·보라빛 하늘 커튼 · 뉘올레순 공동 관측',
           desc: ph.aurora
-            ? '태양에서 날아온 태양풍 입자가 지구 자기장을 타고 내려와 상공의 산소(초록빛)·질소(보라빛) 대기와 충돌하면서 아름다운 빛을 내요!'
-            : '겨울 극야 모드에서 기지 2층 옥상 관측 돔(전천카메라)으로 오로라를 촬영하고 퀴즈를 풀어 보세요!',
+            ? '태양풍 입자가 지구 상공의 산소(초록빛)·질소(보라빛) 대기와 충돌해 빛나는 현상이에요! 뉘올레순 국제 연구 마을의 공동 대기·우주 관측 시설(전천카메라 돔)을 함께 체험해 촬영했답니다.'
+            : '겨울 극야 모드에서 기지 옥상 관측 돔(뉘올레순 국제 연구 마을 공동 전천카메라 관측 체험)으로 오로라를 촬영하고 퀴즈를 풀어 보세요!',
           badge: ph.aurora ? '촬영·퀴즈 완료 ✅' : '미탐구',
           badgeClass: ph.aurora ? 'done' : 'todo',
           photoId: 'aurora',
@@ -2064,10 +2064,10 @@
           unlocked: ph.diamondDust,
           thumb: PORTRAITS.diamondDust,
           title: ph.diamondDust ? '다이아몬드 더스트 (Diamond Dust)' : '??? (맑은 날 북극 필드)',
-          sub: '맑은 날 반짝이는 얼음 결정',
+          sub: '영하 수십 도의 맑은 날 반짝이는 얼음 결정',
           desc: ph.diamondDust
-            ? '구름 한 점 없는 맑고 아주 추운 날, 공기 중의 수증기가 작은 얼음 결정으로 바로 얼어서 햇빛을 받아 보석처럼 반짝이는 현상이에요!'
-            : '맑은 낮(또는 백야) 상태에서 북극 탐험 필드를 거닐며 반짝이는 공기를 관찰해 보세요.',
+            ? '영하 20~30℃ 이하의 매우 춥고 맑은 날, 공기 중의 수증기가 작은 얼음 결정으로 바로 얼어 햇빛에 보석처럼 반짝이는 현상이에요!'
+            : '‘맑은 낮(14:00)’ 모드에서 추운 북극 탐험 필드를 거닐며 햇빛에 반짝이는 얼음 결정을 관측해 보세요.',
           badge: ph.diamondDust ? '현장 관측 ✅' : '미관측',
           badgeClass: ph.diamondDust ? 'done' : 'todo',
         },
@@ -2147,9 +2147,9 @@
           unlocked: ind.dualClock,
           thumb: PORTRAITS.dualClock,
           title: ind.dualClock ? '서울 · 스발바르 듀얼 벽시계' : '??? (2층 연구 지원실)',
-          sub: '한국 vs 스발바르 (-8시간)',
+          sub: '한국 vs 스발바르 (겨울 -8h / 여름 -7h)',
           desc: ind.dualClock
-            ? '다산과학기지가 있는 스발바르는 한국 서울보다 8시간 느려요! 여름에는 해가 지지 않는 백야, 겨울에는 해가 뜨지 않는 극야가 찾아온답니다.'
+            ? '다산과학기지가 있는 스발바르는 겨울 표준시 기준 8시간(여름 서머타임 기간에는 7시간) 느려요! 여름에는 해가 지지 않는 백야, 겨울에는 해가 뜨지 않는 극야가 찾아온답니다.'
             : '계단으로 2층에 올라가 듀얼 벽시계를 확인해 보세요.',
           badge: ind.dualClock ? '기록 완료' : '미조사',
           badgeClass: ind.dualClock ? 'done' : 'todo',
@@ -2221,9 +2221,9 @@
           unlocked: c.krill,
           thumb: PORTRAITS.krill,
           title: c.krill ? '북극 크릴' : '??? (채집 조사 필요)',
-          sub: '새우를 닮은 갑각류',
+          sub: '차가운 북극 바다의 작은 갑각류',
           desc: c.krill
-            ? '바다 얼음 아래 붙어 자라는 미세 조류를 먹고 살아요. 크릴이 많아야 큰 물고기와 바닷새도 배불리 먹을 수 있어요!'
+            ? '남극 크릴처럼 북극 바다에도 차가운 물에 사는 작은 갑각류(북극 크릴·요각류)가 풍부해 북극대구와 바닷새의 소중한 먹이가 된답니다!'
             : '물범 옆 채집 구멍에서 채집망으로 관찰한 뒤 다시 놓아주세요.',
           badge: c.krill ? '관찰·방류 완료' : '미발견',
           badgeClass: c.krill ? 'done' : 'todo',
@@ -2541,7 +2541,7 @@
     let rafId = null;
 
     function renderDrillPhase() {
-      const depthMeters = hits * 350;
+      const depthMeters = hits * 100;
       ui.mgStage.innerHTML = `
         <div class="mg-panel">
           <div class="drill-visual">
@@ -2549,7 +2549,7 @@
               <div class="drill-depth-fill" style="height: ${(hits / 3) * 100}%"></div>
             </div>
           </div>
-          <p style="margin-top:10px;font-weight:700;color:#4E4B42;">빙하 층리 시추 깊이: <span id="drillDepthText">${depthMeters}m</span> / 1,050m (성공 ${hits}/3)</p>
+          <p style="margin-top:10px;font-weight:700;color:#4E4B42;">스발바르 빙하 시추 깊이: <span id="drillDepthText">${depthMeters}m</span> / 300m (성공 ${hits}/3)</p>
           <div class="timing-track">
             <div class="timing-zone"></div>
             <div class="timing-needle" id="drillNeedle" style="left:${needlePos}%"></div>
@@ -2589,9 +2589,9 @@
             iceState.drilled = true;
             renderMagnifierPhase();
           } else {
-            document.getElementById('drillDepthText').textContent = `${hits * 350}m`;
+            document.getElementById('drillDepthText').textContent = `${hits * 100}m`;
             document.querySelector('.drill-depth-fill').style.height = `${(hits / 3) * 100}%`;
-            msgEl.textContent = `멋져요! ${hits * 350}m 빙하 층리를 뚫었어요! (${hits}/3)`;
+            msgEl.textContent = `멋져요! ${hits * 100}m 빙하 층리를 뚫었어요! (${hits}/3)`;
           }
         } else {
           sound.playAlert();
@@ -2619,33 +2619,33 @@
         state.minigameCleanup = null;
       }
       ui.mgSubtitle.textContent =
-        '투명한 빙하 코어를 뽑았어요! 돋보기로 상단(현재)과 하단(과거 1만 년 전) 공기 방울을 각각 눌러 CO₂ 농도 차이를 비교해 보자!';
+        '300m 빙하 코어를 뽑았어요! 돋보기로 상단(오늘날)과 하단(과거 빙하기·홀로세 초기) 공기 방울을 각각 눌러 CO₂ 농도 차이를 비교해 보자!';
 
       function drawInspect() {
         const bothChecked = iceState.topChecked && iceState.bottomChecked;
         ui.mgStage.innerHTML = `
           <div class="mg-panel">
             <div class="core-inspect-box" style="background:linear-gradient(90deg, #98D2EB 0%, #D9F2FC 55%, #F4FBFF 100%);">
-              <span class="core-era-label" style="left:14px;">⬅️ 하단: 과거 1만 년 전</span>
-              <span class="core-era-label" style="right:14px;">상단: 현재 ➡️</span>
+              <span class="core-era-label" style="left:14px;">⬅️ 하단: 과거 약 1만 년 전</span>
+              <span class="core-era-label" style="right:14px;">상단: 오늘날 ➡️</span>
               <button type="button" class="bubble-btn ${iceState.bottomChecked ? 'checked' : ''}"
-                id="bottomBubbleBtn" style="left:24%;top:54%;" title="하단 공기 방울 (과거 1만 년 전)">
+                id="bottomBubbleBtn" style="left:24%;top:54%;" title="하단 공기 방울 (과거 빙하기·홀로세 초기, 약 1만 년 전)">
                 ${iceState.bottomChecked ? '✅ 260ppm' : '🔍 과거'}
               </button>
               <button type="button" class="bubble-btn ${iceState.topChecked ? 'checked' : ''}"
-                id="topBubbleBtn" style="left:76%;top:50%;" title="상단 공기 방울 (현재)">
-                ${iceState.topChecked ? '✅ 420ppm' : '🔍 현재'}
+                id="topBubbleBtn" style="left:76%;top:50%;" title="상단 공기 방울 (오늘날)">
+                ${iceState.topChecked ? '✅ 420ppm' : '🔍 오늘날'}
               </button>
             </div>
             <div class="gas-compare-grid">
               <div class="gas-bar-card">
-                <div style="font-weight:800;font-size:0.84rem;">❄️ 하단 (과거 1만 년 전)</div>
+                <div style="font-weight:800;font-size:0.84rem;">❄️ 하단 (과거 빙하기·홀로세 초기, 약 1만 년 전)</div>
                 <div style="font-size:1.1rem;font-weight:800;color:#3B7C9E;margin-top:4px;">
                   ${iceState.bottomChecked ? '약 260 ppm' : '🔍 돋보기 관찰 대기'}
                 </div>
               </div>
               <div class="gas-bar-card">
-                <div style="font-weight:800;font-size:0.84rem;">🌡️ 상단 (오늘날 현재)</div>
+                <div style="font-weight:800;font-size:0.84rem;">🌡️ 상단 (오늘날)</div>
                 <div style="font-size:1.1rem;font-weight:800;color:#D94B43;margin-top:4px;">
                   ${iceState.topChecked ? '약 420 ppm' : '🔍 돋보기 관찰 대기'}
                 </div>
@@ -2653,7 +2653,7 @@
             </div>
           </div>
           <div class="mg-feedback" id="bubbleInfoBox">
-            ${bothChecked ? '📊 비교 결과: 1만 년 전(약 260ppm)보다 현재(약 420ppm) 이산화탄소가 약 160ppm(+61%)이나 늘었어요!' : '과거(왼쪽)와 현재(오른쪽) 공기 방울을 돋보기로 각각 클릭해 비교해 보자!'}
+            ${bothChecked ? '📊 비교 결과: 과거 빙하기·홀로세 초기(약 1만 년 전, 약 260ppm)보다 오늘날(약 420ppm) 이산화탄소가 약 160ppm이나 높아졌어요! 다산기지 실험실에서는 산업혁명 이전(약 280ppm)과도 이어서 비교해 볼 거예요.' : '과거(약 1만 년 전)와 오늘날 공기 방울을 돋보기로 각각 클릭해 비교해 보자!'}
           </div>
           <div style="text-align:center;">
             <button type="button" id="saveIceCoreBtn" class="primary-cta" ${bothChecked ? '' : 'disabled'}>
@@ -2683,7 +2683,7 @@
             photoId: 'iceCore',
             voicePitch: 310,
             pages: [
-              '대단해! 1만 년 전 얼음(260ppm)과 오늘날 얼음(420ppm)의 이산화탄소 차이를 정확히 비교해 도감에 저장했어!',
+              '대단해! 스발바르 300m 빙하 코어에서 과거 빙하기·홀로세 초기(약 1만 년 전, 약 260ppm)와 오늘날(약 420ppm)의 이산화탄소 차이를 정확히 비교해 도감에 저장했어!',
             ],
           });
         });
@@ -3833,7 +3833,7 @@
           </div>
         </div>
         <div class="mg-feedback" id="gasFeedback">
-          ${bothMatched ? '🎉 막대그래프 비교 완성! 산업혁명 이전(280ppm)보다 현재(420ppm)가 1.5배나 높아져 북극 온난화가 가속화되고 있어요!' : '먼저 진공 챔버에서 얼음을 녹인 뒤, 두 시기의 막대그래프 수치를 연결해 비교해 보자!'}
+          ${bothMatched ? '🎉 막대그래프 비교 완성! 1만 년 전 홀로세 초기(약 260ppm)에 이어 산업혁명 이전(1750년경, 약 280ppm)까지는 안정적이었지만, 오늘날(약 420ppm)엔 1.5배로 크게 높아졌어요!' : '먼저 진공 챔버에서 얼음을 녹인 뒤, 산업혁명 이전(1750년경, 약 280ppm)과 오늘날(약 420ppm) 막대그래프를 연결해 비교해 보자!'}
         </div>
         <div style="text-align:center;">
           <button type="button" id="saveGasBtn" class="primary-cta" ${bothMatched ? '' : 'disabled'}>
@@ -4013,7 +4013,7 @@
           <div style="margin:8px 0 14px;">${PORTRAITS.auroraDome}</div>
           <p style="font-size:0.92rem;margin-bottom:14px;line-height:1.55;">
             겨울 극야 기간에는 낮 12시가 되어도 밤처럼 어둡기 때문에<br/>
-            기지 옥상 <strong>전천카메라 관측 돔</strong>으로 신비로운 오로라를 찍을 수 있어요!
+            뉘올레순 국제 연구 마을의 <strong>공동 대기·우주 관측 시설(전천카메라 관측 돔)</strong> 체험으로 신비로운 오로라를 찍을 수 있어요!
           </p>
           <button type="button" id="switchPolarBtn" class="primary-cta">🌌 겨울 극야·오로라 켜고 촬영하기!</button>
         </div>
@@ -4026,7 +4026,7 @@
     }
 
     ui.mgSubtitle.textContent =
-      '옥상 돔 전천카메라가 하늘을 비추고 있어요! 초록·보라 오로라가 중앙에 밝게 빛날 때 촬영 버튼을 눌러 보자!';
+      '뉘올레순 국제 연구 마을 공동 관측 시설(전천카메라 돔)이 밤하늘을 비추고 있어요! 초록·보라 오로라가 밝게 빛날 때 촬영하자!';
 
     let rafId = null;
 
@@ -4471,8 +4471,14 @@
   function formatKstAndSvalbard() {
     const now = new Date();
     const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+    const utcDate = new Date(utcMs);
+    const month = utcDate.getUTCMonth() + 1;
+    // Svalbard (Norway): Winter Standard Time (Nov-Mar, UTC+1 -> KST -8h), Summer DST (Apr-Oct, UTC+2 -> KST -7h)
+    const isDst = month >= 4 && month <= 10;
+    const diffHours = isDst ? 7 : 8;
+    const svalOffset = isDst ? 2 : 1;
     const kst = new Date(utcMs + 9 * 3600000);
-    const sval = new Date(utcMs + 1 * 3600000); // KST - 8 hours (UTC+1)
+    const sval = new Date(utcMs + svalOffset * 3600000);
     const fmt = (d) =>
       `${String(d.getHours()).padStart(2, '0')}시 ${String(d.getMinutes()).padStart(2, '0')}분`;
     return {
@@ -4480,6 +4486,8 @@
       svalDate: sval,
       kstStr: fmt(kst),
       svalStr: fmt(sval),
+      diffHours,
+      isDst,
     };
   }
 
@@ -4552,7 +4560,7 @@
     if (npc.dynamicClock) {
       const tInfo = formatKstAndSvalbard();
       npc.lines = [
-        `🕰️ 두 개의 벽시계가 나란히 걸려 있어요! 지금 한국(서울)은 ${tInfo.kstStr}, 스발바르 다산기지는 그보다 8시간 느린 ${tInfo.svalStr}이에요.`,
+        `🕰️ 두 개의 벽시계가 나란히 걸려 있어요! 스발바르는 겨울 표준시 기준 8시간(여름 서머타임 기간에는 7시간) 느려요. 지금은 ${tInfo.isDst ? '서머타임 기간이라 7시간' : '겨울 표준시라 8시간'} 차이로 서울 ${tInfo.kstStr}, 스발바르 ${tInfo.svalStr}이에요!`,
         '지구가 둥글어서 시간 차이가 날 뿐만 아니라, 북극은 여름엔 해가 지지 않는 ‘백야’, 겨울엔 깜깜한 ‘극야’가 찾아온답니다!',
       ];
     }
@@ -4654,7 +4662,7 @@
     }
 
     if (intro.arriving) {
-      ui.introCallout.textContent = '⚓ 3회 쇄빙 성공! 뉘올레순 다산과학기지 얼음 선착장에 도착합니다!';
+      ui.introCallout.textContent = '⚓ 3회 쇄빙 성공! 북극해 해빙 연구 항해를 마친 아라온호 여정을 체험한 뒤, 스발바르 뉘올레순 다산과학기지에 도착했어요!';
       ui.introCallout.classList.add('ready');
     } else if (intro.breakAnim) {
       const t = intro.breakAnim.timer;
@@ -5284,8 +5292,8 @@
         }
       }
 
-      // Field Phenomenon 1: Diamond Dust particles in clear weather
-      if (state.season !== 'polarNight') {
+      // Field Phenomenon 1: Diamond Dust crystals appear ONLY in freezing clear weather ('normal'), not Midnight Sun
+      if (state.season === 'normal') {
         for (const dp of state.fieldEvents.diamondParticles) {
           dp.y += dp.speedY * dt;
           if (dp.y > state.camera.viewH + 15) dp.y = -10;
@@ -8017,8 +8025,8 @@
       ctx.restore();
     }
 
-    // 2. Diamond Dust sparkling starlight crystals in clear weather outdoors
-    if (state.season !== 'polarNight' && state.mode !== 'indoor') {
+    // 2. Diamond Dust sparkling starlight crystals ONLY in freezing clear weather ('normal') outdoors
+    if (state.season === 'normal' && state.mode !== 'indoor') {
       ctx.save();
       for (const dp of state.fieldEvents.diamondParticles) {
         const sx = dp.x % w;
