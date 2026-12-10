@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>북극 탐험 시뮬레이션 · 다산과학기지와 극지 연구 미션</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <!-- 2.5D Top-down Canvas -->
+    <canvas id="gameCanvas" aria-label="북극 탐험 2.5D 게임 화면"></canvas>
+
+    <!-- Araon Icebreaker Intro Voyage Overlay -->
+    <section id="introOverlay" class="intro-overlay hidden" aria-label="아라온호 쇄빙 항해 인트로">
+      <div class="intro-top">
+        <div class="intro-status-pill">
+          <span>🚢 아라온호 북극해 항해</span>
+          <span class="intro-divider">·</span>
+          <span id="introCounter">쇄빙 추진 0 / 3</span>
+          <span class="intro-pips" id="introPips">
+            <span class="intro-pip"></span>
+            <span class="intro-pip"></span>
+            <span class="intro-pip"></span>
+          </span>
+        </div>
+        <button type="button" id="introSkipBtn" class="intro-skip-btn" title="선착장으로 바로 이동">
+          건너뛰기 ⏭
+        </button>
+      </div>
+
+      <div id="introCallout" class="intro-callout">
+        좌/우 방향키(◀▶)로 유빙을 피해 항해하고, 두꺼운 해빙 앞에서 <strong>Space / 클릭</strong>으로 얼음을 깨세요!
+      </div>
+
+      <div class="intro-controls">
+        <button type="button" id="introLeftBtn" class="intro-steer-btn" aria-label="왼쪽으로 조종">◀ 좌현</button>
+        <button type="button" id="introRamBtn" class="intro-ram-btn">💥 쇄빙 추진! (Space)</button>
+        <button type="button" id="introRightBtn" class="intro-steer-btn" aria-label="오른쪽으로 조종">우현 ▶</button>
+      </div>
+    </section>
+
+    <!-- Top HUD -->
+    <header id="hud-top">
+      <div class="hud-left">
+        <div class="zone-badge" id="zoneBadge">
+          <span class="zone-dot"></span>
+          <span id="zoneName">① 아라온호 얼음 선착장</span>
+        </div>
+        <nav class="zone-shortcuts" id="zoneShortcuts" aria-label="구역 빠른 이동">
+          <button type="button" class="zone-pill active" data-zone="0" title="아라온호 얼음 선착장으로 이동">1. 선착장</button>
+          <button type="button" class="zone-pill" data-zone="1" title="다산과학기지 베이스캠프로 이동">2. 다산기지</button>
+          <button type="button" class="zone-pill" data-zone="2" title="북극 탐험 필드로 이동">3. 탐험 필드</button>
+        </nav>
+        <button type="button" id="exitIndoorBtn" class="hud-btn exit-indoor-btn hidden" title="다산과학기지 밖으로 나가기">
+          🚪 기지 밖으로 나가기
+        </button>
+
+        <div class="season-controls" id="seasonControls" aria-label="북극 계절 및 자연현상 전환">
+          <button type="button" class="season-pill active" id="arcticClockPill" data-season="normal" title="기본 맑은 낮 모드로 복귀">🌞 맑은 낮 (14:00)</button>
+          <button type="button" class="season-pill" data-season="midnightSun" title="여름 백야 모드 전환">☀️ 여름 백야 (24:00)</button>
+          <button type="button" class="season-pill" data-season="polarNight" title="겨울 극야 & 오로라 모드 전환">🌌 겨울 극야·오로라 (12:00)</button>
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <button type="button" id="journalBtn" class="hud-btn journal-btn" aria-label="북극 탐험 도감 열기">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            <path d="M8 7h8M8 11h6"></path>
+          </svg>
+          <span>북극 탐험 도감</span>
+          <span class="count-pill" id="progressCount">0 / 7 미션</span>
+        </button>
+
+        <button type="button" id="soundBtn" class="hud-btn icon-only" aria-label="효과음 켜기 또는 끄기" title="소리 켜기/끄기">
+          <svg id="soundOnIcon" class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg id="soundOffIcon" class="btn-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        </button>
+
+        <button type="button" id="helpBtn" class="hud-btn icon-only" aria-label="조작 방법 보기" title="탐험 안내">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Compact Mission Strip (Left Side) -->
+    <aside id="missionStrip" class="mission-strip" aria-label="진행 중인 연구 미션">
+      <div class="mission-strip-title">📋 오늘의 북극 연구 미션</div>
+      <div id="missionStripList" class="mission-strip-list"></div>
+    </aside>
+
+    <!-- Dasan Station Indoor Mission Strip (Right Side, visible indoors) -->
+    <aside id="indoorMissionStrip" class="mission-strip indoor-mission-strip hidden" aria-label="다산기지 실내 연구 및 시설 미션">
+      <div class="mission-strip-title" style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+        <span>🏠 다산기지 내부 미션</span>
+        <span id="indoorMissionCount" class="count-pill">0 / 8</span>
+      </div>
+      <div id="indoorMissionList" class="mission-strip-list"></div>
+    </aside>
+
+    <!-- Zone Transition Toast -->
+    <div id="zoneBanner" class="zone-banner hidden" aria-live="polite">
+      <div class="zone-banner-sub" id="zoneBannerSub">ZONE 01</div>
+      <div class="zone-banner-title" id="zoneBannerTitle">아라온호 얼음 선착장</div>
+    </div>
+
+    <!-- Action Prompt Pill -->
+    <button type="button" id="interactPrompt" class="interact-prompt hidden">
+      <span class="key-cap">Space</span>
+      <span id="interactLabel">대화하기</span>
+    </button>
+
+    <!-- Animal Crossing Style Dialogue Box -->
+    <section id="dialogueOverlay" class="dialogue-overlay hidden" role="dialog" aria-live="polite">
+      <div class="dialogue-box" id="dialogueBox">
+        <div class="speaker-tag" id="speakerTag">다산기지 대장님</div>
+        <div class="dialogue-body">
+          <div class="portrait-frame" id="portraitFrame" aria-hidden="true"></div>
+          <div class="dialogue-text-wrap">
+            <p class="dialogue-text" id="dialogueText"></p>
+          </div>
+        </div>
+        <div class="dialogue-footer">
+          <span class="dialogue-hint" id="dialogueHint">클릭 또는 Space로 계속</span>
+          <button type="button" id="dialogueActionBtn" class="dialogue-action-btn hidden">미션 시작하기!</button>
+          <span class="page-indicator" id="pageIndicator">1 / 3</span>
+          <span class="next-arrow" id="nextArrow" aria-hidden="true">▼</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Controls Hint -->
+    <footer id="controlsBar" class="controls-bar">
+      <span><strong>이동:</strong> 방향키 / WASD / 화면 클릭·터치</span>
+      <span class="sep">·</span>
+      <span><strong>대화·미션:</strong> 캐릭터·연구 지점 가까이에서 Space / 클릭</span>
+    </footer>
+
+    <!-- Welcome Start Card -->
+    <div id="welcomeModal" class="modal-backdrop">
+      <div class="storybook-card welcome-card">
+        <div class="welcome-badge">초·중등 환경교육 · 북극 생태 탐험</div>
+        <div class="welcome-illustration" id="welcomeSvgBox" aria-hidden="true"></div>
+        <h1>안녕, 북극 탐험가!</h1>
+        <p class="welcome-desc">
+          대한민국 극지연구소 대원이 되어 <strong>아라온호</strong>부터
+          <strong>다산과학기지 실내·외부</strong>, <strong>툰드라·해빙·빙하</strong>를 누벼 보자!<br />
+          친구들과 함께 <strong>6가지 북극 연구 미션</strong>을 수행하고 탐험 도감을 완성해 줄래?
+        </p>
+        <div class="welcome-controls">
+          <div class="ctrl-chip">⌨️ <strong>WASD / 방향키</strong> 또는 <strong>마우스 클릭</strong>으로 이동해요</div>
+          <div class="ctrl-chip">🔬 반짝이는 <strong>연구 지점 & 친구들</strong>에게 다가가 <strong>Space / 클릭</strong>!</div>
+          <div class="ctrl-chip">🐻‍❄️ 북극곰은 꼭 <strong>100m 안전 거리</strong> 밖에서 망원경으로 관찰해요!</div>
+        </div>
+        <button type="button" id="startBtn" class="primary-cta">북극 탐험 출발하기!</button>
+      </div>
+    </div>
+
+    <!-- Interactive Research Mini-Game Modal -->
+    <div id="minigameModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="mgTitle">
+      <div class="storybook-card minigame-card">
+        <div class="modal-header">
+          <div>
+            <span class="journal-kicker" id="mgKicker">ARCTIC RESEARCH MISSION</span>
+            <h2 id="mgTitle">북극 연구 활동</h2>
+          </div>
+          <button type="button" id="closeMinigameBtn" class="close-circle-btn" aria-label="미니게임 닫기">✕</button>
+        </div>
+        <p class="mg-subtitle" id="mgSubtitle"></p>
+        <div id="mgStage" class="mg-stage"></div>
+      </div>
+    </div>
+
+    <!-- Tabbed Arctic Exploration Encyclopedia (북극 탐험 도감) -->
+    <div id="journalModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="journalTitle">
+      <div class="storybook-card journal-card">
+        <div class="modal-header">
+          <div>
+            <span class="journal-kicker">KOPRI ARCTIC ENCYCLOPEDIA</span>
+            <h2 id="journalTitle">북극 탐험 도감</h2>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <button type="button" id="openCertificateBtn" class="secondary-cta cert-mini-btn" title="수료증 및 실제 사진 앨범 열기">🎓 수료증·앨범</button>
+            <button type="button" id="closeJournalBtn" class="close-circle-btn" aria-label="도감 닫기">✕</button>
+          </div>
+        </div>
+
+        <div class="enc-progress-wrap">
+          <div class="enc-progress-text">
+            <span>전체 탐험 달성도 (연구 미션 7 + 계절 퀴즈 2)</span>
+            <strong id="journalProgressText">0 / 9 완료</strong>
+          </div>
+          <div class="enc-progress-track">
+            <div class="enc-progress-fill" id="journalProgressBar" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="enc-tabs" role="tablist">
+          <button type="button" class="enc-tab active" data-tab="missions">📋 7대 연구 미션</button>
+          <button type="button" class="enc-tab" data-tab="phenomena">🌌 북극 자연현상</button>
+          <button type="button" class="enc-tab" data-tab="indoorLab">🏠 다산기지 실내</button>
+          <button type="button" class="enc-tab" data-tab="iceSoil">🧊 빙하·영구동토</button>
+          <button type="button" class="enc-tab" data-tab="marine">🐟 바다 생물</button>
+          <button type="button" class="enc-tab" data-tab="tundraBear">🌸 툰드라·극지동물</button>
+          <button type="button" class="enc-tab" data-tab="gallery">📸 실제 현장 사진 (10종)</button>
+        </div>
+
+        <div id="journalContent" class="enc-content"></div>
+        <div id="encDetailView" class="enc-detail-view hidden"></div>
+      </div>
+    </div>
+
+    <!-- Completion Celebration & Photo Album Modal -->
+    <div id="completeModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="storybook-card complete-card" id="certificatePrintArea">
+        <div class="complete-ribbon">🎉 ALL ARCTIC MISSIONS & QUIZZES COMPLETE! 🎉</div>
+        <h2>명예 북극 생태 지킴이 수료증</h2>
+        <p class="complete-sub">
+          쇄빙연구선 아라온호 항해부터 다산과학기지 실험실·옥상 관측 돔, 툰드라·해빙·빙하 탐험까지<br />
+          북극의 모든 연구 미션과 계절 자연현상 퀴즈를 훌륭하게 마쳤어요!
+        </p>
+
+        <div class="pledge-card">
+          <div class="pledge-row">
+            <label for="studentNameInput">🧑‍🚀 탐험가 이름</label>
+            <input type="text" id="studentNameInput" maxlength="20" placeholder="이름을 적어 주세요 (예: 김하늘)" />
+          </div>
+          <div class="pledge-row">
+            <label for="studentPledgeInput">🌍 북극을 지키기 위한 나의 다짐</label>
+            <textarea id="studentPledgeInput" rows="2" maxlength="140" placeholder="예: 일회용 플라스틱을 줄이고 전기를 아껴서 북극곰과 물범의 해빙을 지킬게요!"></textarea>
+          </div>
+          <div class="pledge-preview" id="pledgePreviewText">
+            오늘의 탐험을 마치고, 지구의 푸른 북극을 지키기로 약속합니다!
+          </div>
+        </div>
+
+        <div class="album-section">
+          <div class="album-header">
+            <h3>📸 내가 만난 북극의 진짜 모습 (실제 현장 사진 앨범)</h3>
+            <span>게임 속 일러스트와 실제 북극 사진을 비교하며 소중함을 기억해 봐요!</span>
+          </div>
+          <div id="endingPhotoAlbum" class="ending-album-grid"></div>
+        </div>
+
+        <div class="complete-actions no-print">
+          <button type="button" id="printCertificateBtn" class="primary-cta">🖨️ 인쇄 / PDF로 저장하기</button>
+          <button type="button" id="openJournalFromComplete" class="secondary-cta">📘 북극 탐험 도감 보기</button>
+          <button type="button" id="continueExploreBtn" class="secondary-cta">🧭 계속 탐험하기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
