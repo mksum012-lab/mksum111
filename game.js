@@ -11,8 +11,8 @@
   const ZONES = [
     {
       id: 0,
-      sub: 'ZONE 01 · NY-ÅLESUND ICE PIER',
-      title: '① 뉘올레순 아라온호 얼음 선착장',
+      sub: 'ZONE 01 · NY-ÅLESUND HARBOR PIER',
+      title: '① 뉘올레순(니알슨) 부두 · 아라온호 정박지',
       minX: 0,
       maxX: 900,
       spawn: { x: 630, y: 530 },
@@ -366,6 +366,71 @@
         <rect x="46" y="24" width="13" height="11" rx="3.5" fill="#BDE3F2" stroke="#57554B" stroke-width="1.8"/>
         <path d="M54 57 L70 57 Q74 57 74 52" fill="none" stroke="#57554B" stroke-width="2.4" stroke-linecap="round"/>
       </svg>`,
+    arcticDef: `
+      <svg viewBox="0 0 80 80">
+        <rect width="80" height="80" rx="18" fill="#CBE7F4"/>
+        <circle cx="40" cy="40" r="24" fill="#6FB4CE" stroke="#45657E" stroke-width="2.2"/>
+        <path d="M26 32 Q34 24 46 29 Q56 36 48 48 Q35 54 27 44 Z" fill="#F6FBFE" stroke="#85B8CE" stroke-width="1.8"/>
+        <path d="M16 40 Q21 26 28 24 M54 24 Q62 32 62 46" fill="none" stroke="#8FB078" stroke-width="4" stroke-linecap="round"/>
+      </svg>`,
+    arcticCircle: `
+      <svg viewBox="0 0 80 80">
+        <rect width="80" height="80" rx="18" fill="#E3EDF7"/>
+        <circle cx="40" cy="42" r="22" fill="#A5D2E8" stroke="#57554B" stroke-width="2"/>
+        <ellipse cx="40" cy="30" rx="17" ry="6" fill="#FFFDF5" stroke="#D95D4E" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="40" y="21" text-anchor="middle" fill="#B53E31" font-size="8.5" font-weight="bold">66°33′</text>
+      </svg>`,
+    arcticRoute: `
+      <svg viewBox="0 0 80 80">
+        <rect width="80" height="80" rx="18" fill="#E6F2EB"/>
+        <path d="M14 58 Q42 64 64 50" fill="none" stroke="#909CA3" stroke-width="2.6" stroke-dasharray="4 3"/>
+        <path d="M62 50 Q48 18 16 26" fill="none" stroke="#D94B43" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="62" cy="50" r="4" fill="#F29559" stroke="#57554B" stroke-width="1.5"/>
+        <circle cx="16" cy="26" r="4" fill="#4E8DAA" stroke="#57554B" stroke-width="1.5"/>
+      </svg>`,
+    vlbiDish: `
+      <svg viewBox="0 0 80 80">
+        <rect width="80" height="80" rx="18" fill="#DCECF5"/>
+        <path d="M32 66 L40 44 L48 66 Z" fill="#6D7D8A" stroke="#4A453A" stroke-width="2"/>
+        <path d="M19 32 Q36 52 57 38" fill="#FFFFFF" stroke="#4A6B82" stroke-width="2.4"/>
+        <ellipse cx="38" cy="35" rx="20" ry="11" transform="rotate(-18 38 35)" fill="#F7FAFC" stroke="#4A6B82" stroke-width="2.2"/>
+        <line x1="38" y1="35" x2="48" y2="18" stroke="#D95D4E" stroke-width="2.2"/>
+        <circle cx="49" cy="17" r="3" fill="#E8B84B"/>
+      </svg>`,
+    radiosonde: `
+      <svg viewBox="0 0 80 80">
+        <rect width="80" height="80" rx="18" fill="#DCEFF9"/>
+        <circle cx="40" cy="28" r="15" fill="#FFFDF7" stroke="#57554B" stroke-width="2.2"/>
+        <ellipse cx="35" cy="23" rx="5" ry="3" fill="#FFF" opacity="0.9"/>
+        <line x1="40" y1="43" x2="40" y2="55" stroke="#6E6A5E" stroke-width="1.6"/>
+        <rect x="33" y="55" width="14" height="11" rx="3" fill="#F29559" stroke="#57554B" stroke-width="1.8"/>
+      </svg>`,
+    triops: `
+      <svg viewBox="0 0 80 80">
+        <rect width="80" height="80" rx="18" fill="#D2EBF2"/>
+        <ellipse cx="40" cy="42" rx="28" ry="20" fill="#89C7DA" stroke="#4A7E91" stroke-width="2"/>
+        <path d="M28 40 Q40 20 52 40 Q40 46 28 40 Z" fill="#7D8C5B" stroke="#49453B" stroke-width="2"/>
+        <path d="M36 44 L40 58 M40 44 L44 58" stroke="#49453B" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="36" cy="33" r="1.8" fill="#2A2721"/>
+        <circle cx="44" cy="33" r="1.8" fill="#2A2721"/>
+      </svg>`,
+    fossilStream: `
+      <svg viewBox="0 0 80 80">
+        <rect width="80" height="80" rx="18" fill="#F0E4DA"/>
+        <path d="M10 58 Q36 44 70 54 L70 72 L10 72 Z" fill="#C9654B" stroke="#85402E" stroke-width="2"/>
+        <ellipse cx="42" cy="36" rx="22" ry="15" fill="#9E9B92" stroke="#57554B" stroke-width="2.2"/>
+        <path d="M36 36 A6 6 0 1 1 48 36 A4 4 0 1 1 39 36" fill="none" stroke="#57554B" stroke-width="2"/>
+      </svg>`,
+    reindeer: `
+      <svg viewBox="0 0 80 80">
+        <rect width="80" height="80" rx="18" fill="#E3ECD4"/>
+        <path d="M28 24 L20 12 M24 18 L28 11 M52 24 L60 12 M56 18 L52 11" stroke="#8C6D46" stroke-width="2.6" stroke-linecap="round"/>
+        <ellipse cx="40" cy="46" rx="20" ry="17" fill="#D4BEA0" stroke="#57554B" stroke-width="2.2"/>
+        <ellipse cx="40" cy="54" rx="11" ry="8" fill="#F6EFE2" stroke="#57554B" stroke-width="1.8"/>
+        <circle cx="33" cy="42" r="2.2" fill="#3D3830"/>
+        <circle cx="47" cy="42" r="2.2" fill="#3D3830"/>
+        <ellipse cx="40" cy="52" rx="3.4" ry="2.4" fill="#57554B"/>
+      </svg>`,
   };
 
   // Verified Wikimedia Commons Arctic Field Photographs (10 subjects)
@@ -377,13 +442,13 @@
       portrait: 'araon',
       photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/210717_Korean_icebreaker_Araon_(51324493682).jpg?width=640',
       searchQuery: '쇄빙연구선 아라온호 한국 극지연구소',
-      caption: '두꺼운 바다 얼음을 붉은 뱃머리로 깨면서 북극과 남극 바다를 연구하는 우리나라 최초의 쇄빙연구선이에요!',
+      caption: '2009년 취항한 우리나라 최초 쇄빙연구선이에요! 북극·남극을 오가며 활약해 왔고, 북위 80° 이상 고위도 북극해를 더 오래 연구할 차세대 쇄빙연구선(2030년 취항 목표)도 건조 중이랍니다.',
       sourceNote: '사진 출처: Wikimedia Commons (Korean icebreaker Araon)',
     },
     {
       id: 'dasan',
       title: '② 북극 다산과학기지 전경',
-      sub: '노르웨이 스발바르 뉘올레순 (북위 78°55′)',
+      sub: '노르웨이 스발바르 뉘올레순(니알슨 · 북위 78°55′)',
       portrait: 'captain',
       photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ny-Aalesund_IMG_6479_DASAN_korea_IPEV_france.JPG?width=640',
       searchQuery: '북극 다산과학기지 뉘올레순',
@@ -407,7 +472,7 @@
       portrait: 'bear',
       photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Polar_bear_(Ursus_maritimus)_in_the_drift_ice_region_north_of_Svalbard.jpg?width=640',
       searchQuery: '북극곰 스발바르 야생 사진',
-      caption: '흰 털 아래 검은 피부를 가진 북극곰은 바다 얼음(해빙) 위를 걸으며 사냥해요. 해빙이 녹지 않게 지키는 것이 정말 중요해요!',
+      caption: '색소 없이 투명하고 속이 빈 털이 빛을 반사해 하얗게 보이고, 속 피부는 햇빛 열을 모으는 검은색이에요! 해빙이 녹지 않게 지키는 것이 정말 중요해요.',
       sourceNote: '사진 출처: Wikimedia Commons (Polar bear north of Svalbard)',
     },
     {
@@ -546,23 +611,26 @@
     },
     {
       id: 'gearParka',
-      title: '극지 탐험 붉은 방한 파카',
-      sub: '영하 30℃ 칼바람을 막아 주는 극지연구소 피복',
+      title: '대한민국 극지연구소 붉은 방한 파카',
+      sub: 'KOPRI 마크가 부착된 실제 극지 대원 붉은 방한복',
       portrait: 'parka',
-      photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/NORTH_POLE_Me_(19596425446).jpg?width=640',
-      searchQuery: 'polar expedition red down parka',
-      caption: '눈과 얼음 위에서 멀리서도 쉽게 눈에 띄도록 선명한 붉은색 두꺼운 오리털·거위털 파카를 입어 구조와 안전을 지켜요.',
-      sourceNote: '사진 출처: Wikimedia Commons (North Pole Expedition Parka)',
+      photoUrl:
+        'https://commons.wikimedia.org/wiki/Special:FilePath/Dr._In-Young_Ahn_at_the_Korean_Antarctic_Station,_King_Sejong_in_October_2015.jpg?width=640',
+      searchQuery: '대한민국 극지연구소 붉은 방한 파카 피복',
+      caption:
+        '대한민국 극지연구소(KOPRI) 대원들이 실제 착용하는 붉은색 극지 방한 파카예요! 영하 수십 도 칼바람을 막고 눈밭에서도 멀리서 쉽게 눈에 띈답니다.',
+      sourceNote: '사진 출처: Wikimedia Commons (대한민국 극지연구소 안인영 박사 · KOPRI)',
     },
     {
       id: 'gearBoots',
-      title: '극지 특수 방한화 (버니 부츠)',
-      sub: '발가락 동상을 막는 두꺼운 단열 방한 부츠',
+      title: '극지 설상화 (방수·내피 방한화)',
+      sub: '두꺼운 보온 내피와 방수 고무 밑창 극지 방한 부츠',
       portrait: 'bootsCrampons',
-      photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/White_Bata_Bunny_Boots.jpg?width=640',
-      searchQuery: 'extreme cold weather bunny boots polar',
-      caption: '영하 수십 도의 눈밭과 얼음 위에서도 발이 얼지 않도록 두꺼운 공기층·단열재로 만든 극지 전용 방한 부츠예요.',
-      sourceNote: '사진 출처: Wikimedia Commons (Extreme Cold Vapor-Barrier Boots)',
+      photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Boot.agr.jpg?width=640',
+      searchQuery: '극지연구소 설상화 방한화 부츠',
+      caption:
+        '우리나라 극지 대원들이 눈과 빙하 위에서 신는 내피 일체·분리형 방한 부츠(설상화)예요! 고무 밑창이 물기를 막고 두꺼운 펠트 내피가 발을 따뜻하게 지켜 줘요.',
+      sourceNote: '사진 출처: Wikimedia Commons (Insulated Winter Snow Boot)',
     },
     {
       id: 'gearCrampons',
@@ -571,18 +639,20 @@
       portrait: 'bootsCrampons',
       photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Crampon.JPG?width=640',
       searchQuery: '빙하 아이젠 crampons',
-      caption: '부츠 바닥에 단단히 묶으면 날카로운 금속 발톱이 빙하 표면을 콕 찍어 미끄러지지 않고 안전하게 걸을 수 있답니다!',
+      caption:
+        '방한화 바닥에 단단히 묶으면 날카로운 금속 발톱이 빙하 표면을 콕 찍어 미끄러지지 않고 안전하게 걸을 수 있답니다!',
       sourceNote: '사진 출처: Wikimedia Commons (Mountaineering Crampons)',
     },
     {
       id: 'gearGloves',
-      title: '극지용 이중 방한 장갑',
-      sub: '손가락 보온과 장비 조작을 돕는 방풍 장갑',
+      title: '극지용 방풍·보온 방한 장갑',
+      sub: '야외 관측과 장비 조작을 돕는 검은 방한 장갑',
       portrait: 'gloves',
-      photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hestra_Index-Finger_Ski_Gloves.jpg?width=640',
-      searchQuery: 'extreme cold weather expedition gloves',
-      caption: '차가운 금속 드릴이나 관측 장비를 다룰 때 맨손이 얼어붙지 않도록 가죽·보온 내피가 겹쳐진 두꺼운 방한 장갑을 껴요.',
-      sourceNote: '사진 출처: Wikimedia Commons (Heavy Cold-Weather Gloves)',
+      photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Skiglove.png?width=640',
+      searchQuery: '극지 방한 장갑 고어텍스 겨울 장갑',
+      caption:
+        '극지 대원들이 방한 파카와 함께 착용하는 두꺼운 가죽·방풍 방한 장갑이에요! 추운 바람을 막고 차가운 금속 관측 장비를 안전하게 다룰 수 있답니다.',
+      sourceNote: '사진 출처: Wikimedia Commons (Insulated Cold-Weather Gloves)',
     },
     {
       id: 'gearFlare',
@@ -806,6 +876,189 @@
   const sound = new SoundEngine();
 
   // =========================================================
+  // 3B. KOREAN TTS, HIGHLIGHT MARKUP & QUIZ COOLDOWN HELPERS
+  // =========================================================
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function stripMarkup(str) {
+    return String(str || '')
+      .replace(/<<[^|>]+?\|([^>]+?)>>/g, '$1')
+      .replace(/\[\[([^\]]+?)\]\]/g, '$1');
+  }
+
+  function formatRichText(raw) {
+    const src = String(raw || '');
+    const tokens = src.split(/(\[\[[^\]]+?\]\]|<<[^|>]+?\|[^>]+?>>)/g);
+    return tokens
+      .map((tok) => {
+        if (tok.startsWith('[[') && tok.endsWith(']]')) {
+          return `<span class="kw-hl">${escapeHtml(tok.slice(2, -2))}</span>`;
+        }
+        if (tok.startsWith('<<') && tok.endsWith('>>')) {
+          const barIdx = tok.indexOf('|');
+          if (barIdx > 2) {
+            const clueId = tok.slice(2, barIdx);
+            const inner = tok.slice(barIdx + 1, -2);
+            return `<span class="clue-target" data-clue="${escapeHtml(clueId)}">${formatRichText(inner)}</span>`;
+          }
+        }
+        return escapeHtml(tok);
+      })
+      .join('');
+  }
+
+  const tts = {
+    enabled: true,
+    supported:
+      typeof window !== 'undefined' &&
+      'speechSynthesis' in window &&
+      typeof SpeechSynthesisUtterance !== 'undefined',
+
+    cleanForSpeech(raw) {
+      return stripMarkup(raw)
+        .replace(/<[^>]*>/g, ' ')
+        .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\uFE0F]/gu, '')
+        .replace(/CO₂/g, '이산화탄소')
+        .replace(/CH₄/g, '메탄가스')
+        .replace(/℃/g, '도')
+        .replace(/ppm/gi, '피피엠')
+        .replace(/\s+/g, ' ')
+        .trim();
+    },
+
+    stop() {
+      if (!this.supported) return;
+      try {
+        window.speechSynthesis.cancel();
+      } catch (_) {}
+    },
+
+    speak(rawText, force = false) {
+      if (!this.supported || (!this.enabled && !force)) return;
+      const text = this.cleanForSpeech(rawText);
+      if (!text) return;
+      this.stop();
+      try {
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'ko-KR';
+        utter.rate = 1.03;
+        utter.pitch = 1.04;
+        window.speechSynthesis.speak(utter);
+      } catch (_) {}
+    },
+
+    syncButtons() {
+      if (ui.ttsBtn) {
+        ui.ttsBtn.textContent = this.enabled ? '🔊 낭독 ON' : '🔇 낭독 OFF';
+        ui.ttsBtn.classList.toggle('active', this.enabled);
+        ui.ttsBtn.setAttribute('aria-pressed', String(this.enabled));
+      }
+      if (ui.prologueTtsBtn) {
+        ui.prologueTtsBtn.textContent = this.enabled ? '🔊 음성 낭독 ON' : '🔇 음성 낭독 OFF';
+        ui.prologueTtsBtn.classList.toggle('active', this.enabled);
+        ui.prologueTtsBtn.setAttribute('aria-pressed', String(this.enabled));
+      }
+    },
+
+    toggle() {
+      this.enabled = !this.enabled;
+      if (!this.enabled) this.stop();
+      this.syncButtons();
+      return this.enabled;
+    },
+  };
+
+  /**
+   * Anti-guessing guard for 3-option quizzes:
+   * On wrong choice -> flashes clue spans + disables options for 2.0s re-read cooldown.
+   */
+  function attachGuardedQuiz({ buttons, options, msgEl, clueContainer, onCorrect, defaultWrongMsg }) {
+    let cooldownActive = false;
+    let cooldownInterval = null;
+    let solved = false;
+
+    const triggerClueFlash = (clueKey) => {
+      if (!clueContainer) return;
+      const selector = clueKey ? `.clue-target[data-clue="${clueKey}"]` : '.clue-target';
+      let targets = Array.from(clueContainer.querySelectorAll(selector));
+      if (!targets.length) targets = Array.from(clueContainer.querySelectorAll('.clue-target'));
+      targets.forEach((el) => {
+        el.classList.remove('clue-flash');
+        void el.offsetWidth;
+        el.classList.add('clue-flash');
+      });
+    };
+
+    buttons.forEach((btn, idx) => {
+      btn.addEventListener('click', () => {
+        if (cooldownActive || solved) return;
+        const opt = options[idx];
+        if (!opt) return;
+
+        if (opt.correct) {
+          solved = true;
+          if (cooldownInterval) clearInterval(cooldownInterval);
+          btn.classList.add('correct');
+          buttons.forEach((b) => {
+            b.disabled = true;
+          });
+          onCorrect(btn, idx);
+          return;
+        }
+
+        btn.classList.add('wrong');
+        sound.playAlert();
+        triggerClueFlash(opt.clueKey);
+
+        cooldownActive = true;
+        buttons.forEach((b) => {
+          b.disabled = true;
+          b.classList.add('cooldown');
+        });
+
+        let remain = 2;
+        const hintLine = opt.hint || defaultWrongMsg || '위 설명의 노란 단서를 다시 읽어 보세요!';
+        if (msgEl) {
+          msgEl.innerHTML = `⏳ <strong>${remain}초</strong> 동안 위 설명의 노란 단서를 다시 확인해 보세요! (${hintLine})`;
+        }
+
+        cooldownInterval = setInterval(() => {
+          remain--;
+          if (remain > 0) {
+            if (msgEl) {
+              msgEl.innerHTML = `⏳ <strong>${remain}초</strong> 동안 위 설명의 노란 단서를 다시 확인해 보세요! (${hintLine})`;
+            }
+          } else {
+            clearInterval(cooldownInterval);
+            cooldownInterval = null;
+            cooldownActive = false;
+            if (!solved) {
+              buttons.forEach((b) => {
+                b.disabled = false;
+                b.classList.remove('cooldown');
+              });
+              if (msgEl) {
+                msgEl.innerHTML = `💡 다시 선택할 수 있어요! 노란 형광펜 단서를 보고 정답을 골라 보세요.`;
+              }
+            }
+          }
+        }, 1000);
+      });
+    });
+
+    return () => {
+      if (cooldownInterval) clearInterval(cooldownInterval);
+    };
+  }
+
+  // =========================================================
   // 4. NPCS, RESEARCH SPOTS & FRIENDLY COLLOQUIAL DIALOGUES
   // =========================================================
   const MISSIONS = [
@@ -885,10 +1138,9 @@
       interactRadius: 88,
       missionAction: { id: 'iceCore', label: '빙하 시추 지점으로 안내받기' },
       lines: [
-        '반가워, 새로운 극지 탐험가 대원! 여기는 우리나라의 북극 연구 거점 ‘다산과학기지’란다.',
-        '오늘 너에게 중요한 연구 임무를 부탁하려고 해. 동쪽 빙하 지점에 가서 ‘빙하 코어’를 뽑아 줄래?',
-        '얼음 기둥 속에 갇혀 있는 옛날 공기 방울을 돋보기로 살펴보면, 지구의 이산화탄소가 얼마나 변했는지 알 수 있거든!',
-        '참! 빙하 근처에 북극곰이 있으니 꼭 ‘100m 안전 거리’를 지키는 거 잊지 마!',
+        '안녕, 새 대원! 여기는 우리나라 북극 기지 [[다산과학기지]]란다.',
+        '동쪽 빙하에서 [[빙하 코어]]를 뽑아 옛날 [[이산화탄소]] 변화를 살펴볼래?',
+        '빙하 근처 [[북극곰]] 앞에서는 꼭 [[100m 안전 거리]]를 지켜야 해!',
       ],
     },
     {
@@ -906,9 +1158,9 @@
       interactRadius: 96,
       missionAction: { id: 'bearWatch', label: '북극곰 관측 포인트로 안내' },
       lines: [
-        '끼룩끼룩! 안녕, 빨간 파카 탐험가! 나는 북극과 남극을 왕복 7만 km나 날아다니는 ‘북극제비갈매기’ 티니야.',
-        '방금 하늘 위를 날다 보니까, 동쪽 푸른 빙하 끝에 커다란 북극곰 가족이 있더라!',
-        '하지만 야생 북극곰에게 너무 가까이 가면 서로 위험해져. 100m 안전 거리 밖에서 망원경으로 초점을 맞춰 멋지게 촬영해 볼래?',
+        '끼룩! 난 북극과 남극을 왕복 7만 km 날아가는 [[북극제비갈매기]]야.',
+        '동쪽 푸른 빙하 끝에 커다란 [[북극곰 가족]]이 있더라!',
+        '[[100m 안전 거리]] 밖에서 [[망원경 초점]]을 맞춰 촬영해 보자!',
       ],
     },
     {
@@ -934,9 +1186,9 @@
       ],
       missionAction: { id: 'permafrost', label: '영구동토층 토양 코어 시추 시작!' },
       lines: [
-        '콩콩! 툰드라에 온 걸 환영해! 내 하얀 털 멋지지? 겨울엔 눈처럼 하얗지만, 여름이 오면 바위색처럼 갈색 털로 갈아입어!',
-        '우리가 밟고 있는 이 땅 아래에는 수천 년 동안 꽁꽁 얼어 있는 ‘영구동토층’이 숨어 있단다.',
-        '지구가 더워져서 영구동토층이 녹으면 땅속 메탄가스가 새어 나올 수 있어! 특수 오거 드릴로 토양 코어를 뽑아 메탄 수치를 재 볼래?',
+        '콩콩! 난 겨울엔 하얗고 여름엔 갈색 털로 변하는 [[북극여우]]야!',
+        '툰드라 땅 아래엔 수천 년간 얼어 있는 [[영구동토층]]이 있어.',
+        '땅이 녹아 나오는 [[메탄가스]] 수치를 드릴로 시추해 측정해 볼래?',
       ],
     },
     {
@@ -955,8 +1207,8 @@
       plantKey: 'saxifrage',
       missionAction: { id: 'scan_saxifrage', label: '🔍 방형구·확대경 비파괴 스캔 열기' },
       lines: [
-        '살랑살랑~ 반가워! 나는 북극 툰드라에서 가장 먼저 피어나는 보라색 꽃, ‘자주범의귀’야.',
-        '차가운 바람을 버티려고 키를 아주 낮게 눕히고, 여러 포기가 푹신한 방석처럼 옹기종기 모여 체온을 지켜! 북극 식물은 소중해서 절대 뽑지 않고 관찰해야 해.',
+        '나는 북극 툰드라에 가장 먼저 피어나는 보라색 꽃 [[자주범의귀]]야.',
+        '방석처럼 모여 [[체온 유지]]를 하고, 절대 [[뽑지 않고]] 관찰해 줘!',
       ],
     },
     {
@@ -975,8 +1227,8 @@
       plantKey: 'willow',
       missionAction: { id: 'scan_willow', label: '🔍 방형구·확대경 비파괴 스캔 열기' },
       lines: [
-        '안녕! 내가 작은 풀처럼 보이지만 사실은 어엿한 ‘나무’인 ‘북극버들’이야. 세상에서 가장 키가 작은 나무 중 하나지!',
-        '거센 바람을 피해 땅바닥을 기듯이 옆으로 자라고, 잎과 꽃에 난 보송보송한 솜털로 따뜻한 패딩처럼 열을 지켜.',
+        '작은 풀 같지만 나는 세계에서 가장 작은 나무인 [[북극버들]]이야!',
+        '강풍을 피해 옆으로 자라고, [[솜털]]로 패딩처럼 추위를 견뎌.',
       ],
     },
     {
@@ -995,8 +1247,8 @@
       plantKey: 'lichen',
       missionAction: { id: 'scan_lichen', label: '🔍 방형구·확대경 비파괴 스캔 열기' },
       lines: [
-        '안녕, 탐험가! 바위 위에 알록달록 붙어 있는 나는 균류와 조류가 힘을 합쳐 함께 살아가는 ‘지의류’야.',
-        '흙이 거의 없는 차가운 돌 위에서도 햇빛과 수분만 있으면 천천히 자랄 수 있고, 순록들이 겨울에 눈을 파헤치고 나를 찾아 먹기도 해!',
+        '바위에 붙은 나는 균류와 조류가 함께 살아가는 [[지의류]]야.',
+        '흙 없는 돌 위에서도 자라며, 겨울엔 [[순록의 먹이]]가 되어 줘!',
       ],
     },
     {
@@ -1014,9 +1266,9 @@
       interactRadius: 105,
       missionAction: { id: 'marine', label: '바닷속 채집망 조사 시작!' },
       lines: [
-        '푸하~! 까꿍! 얼음 숨구멍 밖에서 만나서 정말 반가워. 나는 ‘고리무늬물범’ 동글이야!',
-        '우리 물범들은 바다 얼음(해빙)에 숨구멍을 뚫어 놓고 숨을 쉬며, 얼음 아래 표층·중층·심층 바닷속에서 물고기를 사냥해.',
-        '바로 내 오른쪽 구멍 아래에서 직접 원뿔형 채집망을 조종해 미세플라스틱 쓰레기를 피해 북극대구·크릴·플랑크톤을 채집·방생해 볼래?',
+        '까꿍! 얼음 숨구멍으로 얼굴을 내민 [[고리무늬물범]] 동글이야.',
+        '우리는 [[바다 얼음(해빙)]]에 숨구멍을 뚫어 숨 쉬고 사냥해.',
+        '오른쪽 구멍에서 [[채집망]]을 조종해 생물들을 관찰·방생해 볼래?',
       ],
     },
     {
@@ -1035,9 +1287,9 @@
       dangerRadius: 152,
       missionAction: { id: 'bearWatch', label: '망원경으로 초점 맞춰 촬영하기!' },
       lines: [
-        '와! 안전 거리 100m 밖에서 조용히 바라봐 줘서 고마워. 나는 북극의 최상위 포식자 ‘북극곰’이야.',
-        '내 흰 털 속 피부는 사실 햇빛 열을 잘 모으는 검은색이고, 발바닥에 털이 나 있어서 얼음 위에서도 안 미끄러진단다!',
-        '저기 움직이는 어미·아기 곰 모습을 안전 거리 밖에서 망원경 초점을 맞춰 멋지게 촬영해 볼래?',
+        '안전 거리 [[100m 밖]]에서 지켜봐 줘서 고마워, 난 [[북극곰]]이야.',
+        '내 털은 사실 [[투명한 관]]이라 빛을 반사해 하얗게 보이고, 속 피부는 [[검은색]]이지!',
+        '멀리서 [[망원경 초점]]을 맞춰 우리 가족을 안전하게 촬영해 봐!',
       ],
     },
     {
@@ -1054,8 +1306,9 @@
       radius: 18,
       interactRadius: 72,
       lines: [
-        '🚢 대한민국 최초의 쇄빙연구선 ‘아라온호’예요! 아라온호는 주로 척치해·동시베리아해 같은 북극해 해빙 구역에서 얼음을 깨며 바다와 기후를 연구하죠.',
-        '다산기지가 있는 스발바르 뉘올레순은 따뜻한 북대서양 해류 덕분에 여름엔 바다가 얼지 않는 항구예요. 북극해 해빙 연구 항해를 마친 아라온호 여정을 체험한 뒤, 이곳 다산과학기지에 도착했답니다!',
+        '🚢 대한민국 최초의 쇄빙연구선 [[아라온호]]예요! (2030년엔 [[차세대 쇄빙연구선]]도 합류해요!)',
+        '[[척치해·동시베리아해]] 같은 북극해 해빙을 깨며 바다와 기후를 연구하죠.',
+        '이곳 [[뉘올레순(니알슨)]]은 따뜻한 해류 덕분에 여름에 바다가 얼지 않는 연구 항구예요!',
       ],
     },
     // --- Interactive Research Spots on the Map ---
@@ -1136,8 +1389,8 @@
       interactRadius: 76,
       indoorItemKey: 'radioSign',
       lines: [
-        '📡 “북위 78° 55′ 다산과학기지 · 전파 간섭 방지를 위해 Wi-Fi / 블루투스 OFF!” 안내 표지판이에요.',
-        '이곳 뉘올레순 국제 북극 연구 마을은 아주 예민한 우주·기상 관측 장비가 많아서, 연구원들도 무선 전파를 끄고 조용히 연구한답니다!',
+        '📡 “북위 78° 55′ [[라디오 사일런스(Radio Silence)]] · Wi-Fi/BT OFF!” 안내판이에요.',
+        '옆의 [[VLBI 전파망원경]]이 먼 우주 퀘이사 신호를 받아 지구의 움직임과 기후변화를 재거든요!',
       ],
     },
     {
@@ -1154,8 +1407,8 @@
       interactRadius: 82,
       phenomenonKey: 'patternedGround',
       lines: [
-        '🪨 바닥을 보세요! 돌들이 신기하게도 벌집처럼 다각형 모양을 이루고 있죠? 이걸 ‘구조토’라고 불러요.',
-        '툰드라 땅이 겨울엔 꽁꽁 얼어 부풀고 여름엔 녹기를 반복하면서, 큰 돌들이 바깥쪽으로 밀려나 자연스럽게 다각형 무늬가 만들어진답니다!',
+        '🪨 돌들이 벌집처럼 다각형 무늬를 이룬 이걸 [[구조토]]라고 불러요.',
+        '[[빙하]]가 흙·돌을 나른 땅이 얼고 녹기를 반복하며 돌들이 밀려나 생긴 무늬랍니다!',
       ],
     },
     {
@@ -1173,8 +1426,8 @@
       interactRadius: 96,
       missionAction: { id: 'photo_polarTent', label: '📸 실제 북극 야영 텐트 사진 보기' },
       lines: [
-        '⛺ 둥글고 알록달록한 이건 ‘극지 야영 돔 텐트’예요! 하얀 눈밭에서도 헬기나 동료가 멀리서 잘 찾을 수 있도록 선명한 주황색·노란색을 쓰죠.',
-        '둥근 반구형 지붕 덕분에 차가운 북극 강풍이 불어도 무너지지 않고, 기지 밖으로 빙하 조사를 나갔을 때 대원들의 따뜻한 임시 집이 된답니다!',
+        '⛺ 이건 눈밭에서도 눈에 잘 띄는 주황빛 [[극지 야영 돔 텐트]]예요!',
+        '둥근 반구형 지붕이라 강한 북극 바람도 버티는 [[임시 캠프]]랍니다.',
       ],
     },
     {
@@ -1192,7 +1445,7 @@
       interactRadius: 94,
       missionAction: { id: 'photo_polarTent', label: '📸 실제 북극 야영 텐트 사진 보기' },
       lines: [
-        '⛺ 이 노란 돔 텐트 안에는 두꺼운 침낭과 보온 매트, 비상 식량이 들어 있어요! 아래 버튼이나 초상화를 눌러 실제 북극 설상 캠프 사진도 확인해 보세요.',
+        '⛺ 노란 돔 텐트 안엔 두꺼운 침낭·보온 매트·비상 식량이 들어 있어요! 초상화를 눌러 실제 사진도 보세요.',
       ],
     },
     {
@@ -1210,8 +1463,99 @@
       interactRadius: 94,
       missionAction: { id: 'photo_snowmobile', label: '📸 실제 스발바르 스노우모빌 사진 보기' },
       lines: [
-        '🛷 썰매처럼 보이지만 이건 눈과 얼음 위를 씽씽 달리는 ‘스노우모빌(설상차)’이에요! 썰매는 뒤에 줄로 매달아 연구 장비를 싣고 끌고 다니는 데 쓰죠.',
-        '바퀴 대신 앞에는 스키 날이, 아래에는 탱크 같은 검은 무한궤도 벨트가 달려 있어 두꺼운 눈밭에서도 미끄러지지 않고 빠르고 안전하게 이동한답니다!',
+        '🛷 썰매처럼 보이지만 눈 위를 달리는 극지 설상차 [[스노우모빌]]이에요!',
+        '앞쪽 [[스키 날]]과 아래 [[무한궤도 벨트]] 덕분에 눈밭도 미끄러지지 않고 달린답니다!',
+      ],
+    },
+    {
+      id: 'vlbiDish',
+      name: '브랜달 VLBI 전파망원경',
+      tagColor: '#45657E',
+      portrait: 'vlbiDish',
+      voicePitch: 450,
+      x: 955,
+      y: 415,
+      baseX: 955,
+      baseY: 415,
+      radius: 26,
+      interactRadius: 84,
+      isSpot: true,
+      missionId: 'vlbiObservatory',
+      lines: [],
+    },
+    {
+      id: 'radiosondeSpot',
+      name: '기상 풍선 라디오존데 발사대',
+      tagColor: '#4E8DAA',
+      portrait: 'radiosonde',
+      voicePitch: 480,
+      x: 1395,
+      y: 445,
+      baseX: 1395,
+      baseY: 445,
+      radius: 22,
+      interactRadius: 80,
+      isSpot: true,
+      missionId: 'radiosondeLaunch',
+      lines: [],
+    },
+    {
+      id: 'triopsPool',
+      name: '툰드라 물웅덩이 · 트리옵스',
+      tagColor: '#5697B8',
+      portrait: 'triops',
+      voicePitch: 520,
+      x: 1845,
+      y: 585,
+      baseX: 1845,
+      baseY: 585,
+      radius: 26,
+      interactRadius: 84,
+      isSpot: true,
+      missionId: 'triopsInspect',
+      lines: [],
+    },
+    {
+      id: 'fossilStream',
+      name: '적철석 붉은 강 & 고대 화석 지대',
+      tagColor: '#B85842',
+      portrait: 'fossilStream',
+      voicePitch: 420,
+      x: 2145,
+      y: 575,
+      baseX: 2145,
+      baseY: 575,
+      radius: 28,
+      interactRadius: 86,
+      isSpot: true,
+      missionId: 'fossilInspect',
+      lines: [],
+    },
+    {
+      id: 'reindeer',
+      name: '스발바르 순록 별이',
+      tagColor: '#9C7B56',
+      portrait: 'reindeer',
+      voicePitch: 410,
+      x: 1875,
+      y: 415,
+      baseX: 1875,
+      baseY: 415,
+      radius: 26,
+      interactRadius: 86,
+      patrolIdx: 0,
+      patrolTimer: 0,
+      patrolSpeed: 38,
+      patrolPoints: [
+        { x: 1865, y: 395 },
+        { x: 1995, y: 435 },
+        { x: 1895, y: 475 },
+      ],
+      dasanJuniorKey: 'reindeer',
+      lines: [
+        '음메~ 안녕! 나는 스발바르 툰드라를 누비는 작은 야생 [[스발바르 순록]]이야.',
+        '나도 북극여우처럼 여름엔 [[갈색 털]], 겨울엔 [[하얀 털]]로 갈아입어!',
+        '눈이 많이 쌓인 겨울엔 발굽으로 눈을 파헤쳐 바위 위 [[지의류]]를 뜯어 먹고 버틴단다!',
       ],
     },
   ];
@@ -1249,8 +1593,8 @@
       indoorItemKey: 'freezer',
       missionAction: { id: 'freezerPhoto', label: '📸 실제 초저온 냉동고·시료 사진 보기' },
       lines: [
-        '❄️ 영하 80도(-80℃)까지 내려가는 초저온 냉동고예요! 북극에서 채집한 바닷물·생물 시료와 빙하 얼음을 상하지 않게 보관하죠.',
-        '이렇게 아주 낮은 온도에서 얼려 두어야 나중에 한국 극지연구소 본원으로 가져가도 DNA와 성분을 정확하게 연구할 수 있답니다! 아래 버튼이나 초상화를 눌러 실제 모습을 보세요.',
+        '❄️ 영하 80℃까지 내려가는 [[초저온 냉동고]]예요!',
+        '채집한 바닷물·빙하 시료를 [[원래 성분]] 그대로 보관해 한국으로 보낸답니다.',
       ],
     },
     {
@@ -1269,8 +1613,8 @@
       indoorItemKey: 'safetyGear',
       missionAction: { id: 'gearGallery', label: '🧥 극지 안전 장비 4종 실제 사진 보기' },
       lines: [
-        '🧥 두꺼운 붉은 극지 방한 파카, 특수 방한 부츠와 아이젠, 이중 방한 장갑, 비상용 신호탄(플레어 건)이 걸려 있어요!',
-        '야외 조사 중 칼바람이나 미끄러운 빙하, 북극곰으로부터 대원들의 안전을 지켜 주는 필수 장비랍니다! 버튼이나 초상화를 눌러 실제 사진 갤러리를 열어 보세요.',
+        '🧥 붉은 극지 방한 파카, [[아이젠]], 방한 장갑, [[플레어 건(신호탄)]]이 걸려 있어요!',
+        '강풍과 미끄러운 빙하, 북극곰으로부터 대원을 지키는 [[필수 안전 장비]]예요!',
       ],
     },
     {
@@ -1405,6 +1749,8 @@
     { x: 1585, y: 292, r: 42 }, // Orange Dome Tent
     { x: 1690, y: 362, r: 38 }, // Yellow Dome Tent
     { x: 1495, y: 380, r: 22 }, // Snowman
+    { x: 955, y: 408, r: 22 },  // Brandal VLBI Dish Base
+    { x: 1395, y: 440, r: 16 }, // Radiosonde Launch Pad
     { x: 1890, y: 248, r: 28 }, // Tundra boulder
     { x: 2325, y: 228, r: 32 }, // Tundra boulder
     { x: 2155, y: 775, r: 40 }, // Seal breathing hole rim
@@ -1503,6 +1849,12 @@
     hudTop: document.getElementById('hud-top'),
     missionStrip: document.getElementById('missionStrip'),
     controlsBar: document.getElementById('controlsBar'),
+    prologueOverlay: document.getElementById('prologueOverlay'),
+    prologueCounter: document.getElementById('prologueCounter'),
+    prologuePips: Array.from(document.querySelectorAll('#prologuePips .intro-pip')),
+    prologueTtsBtn: document.getElementById('prologueTtsBtn'),
+    prologueSkipBtn: document.getElementById('prologueSkipBtn'),
+    prologueStage: document.getElementById('prologueStage'),
     introOverlay: document.getElementById('introOverlay'),
     introCounter: document.getElementById('introCounter'),
     introPips: Array.from(document.querySelectorAll('#introPips .intro-pip')),
@@ -1532,6 +1884,7 @@
     speakerTag: document.getElementById('speakerTag'),
     portraitFrame: document.getElementById('portraitFrame'),
     dialogueText: document.getElementById('dialogueText'),
+    dialogueSpeakBtn: document.getElementById('dialogueSpeakBtn'),
     dialogueActionBtn: document.getElementById('dialogueActionBtn'),
     pageIndicator: document.getElementById('pageIndicator'),
     nextArrow: document.getElementById('nextArrow'),
@@ -1553,6 +1906,7 @@
     mgSubtitle: document.getElementById('mgSubtitle'),
     mgStage: document.getElementById('mgStage'),
     soundBtn: document.getElementById('soundBtn'),
+    ttsBtn: document.getElementById('ttsBtn'),
     soundOnIcon: document.getElementById('soundOnIcon'),
     soundOffIcon: document.getElementById('soundOffIcon'),
     helpBtn: document.getElementById('helpBtn'),
@@ -1573,13 +1927,18 @@
 
   const state = {
     started: false,
-    mode: 'welcome', // 'welcome' | 'intro' | 'explore' | 'indoor'
+    mode: 'welcome', // 'welcome' | 'prologue' | 'intro' | 'explore' | 'indoor'
     indoorFloor: 1,
     season: 'normal', // 'normal' | 'midnightSun' | 'polarNight'
     time: 0,
     currentZoneId: 0,
     activeEncTab: 'missions',
     celebratedComplete: false,
+    prologueCards: {
+      arcticDef: false,
+      arcticCircle: false,
+      arcticRoute: false,
+    },
     phenomena: {
       midnightSun: false,
       polarNight: false,
@@ -1620,13 +1979,28 @@
       },
       bearWatch: { done: false },
       microscope: { done: false, focused: false, collected: [false, false, false, false] },
-      gasGraph: { done: false, thawed: false, matched: { preIndustrial: false, present: false } },
+      gasGraph: {
+        done: false,
+        thawed: false,
+        vacuumSteps: 0,
+        iceMelted: false,
+        meltProgress: 0,
+        captured: { co2: false, ch4: false, dust: false },
+        matched: { preIndustrial: false, present: false },
+      },
       indoorItems: {
         radioSign: false,
         freezer: false,
         safetyGear: false,
         dualClock: false,
         seaIceMonitor: false,
+      },
+      dasanJunior: {
+        vlbi: false,
+        radiosonde: false,
+        triops: false,
+        fossilStream: false,
+        reindeer: false,
       },
     },
     keys: new Set(),
@@ -1647,6 +2021,8 @@
       pageIdx: 0,
       charIdx: 0,
       typingTimer: 0,
+      readyDelay: 0,
+      spokenPageIdx: -1,
       isAlert: false,
       voicePitch: 440,
       action: null,
@@ -2010,6 +2386,46 @@
           photoId: photoMap[m.id],
         };
       });
+    } else if (tab === 'arcticBasics') {
+      const pc = state.prologueCards;
+      cards = [
+        {
+          unlocked: pc.arcticDef,
+          thumb: PORTRAITS.arcticDef,
+          title: pc.arcticDef ? '① 북극의 정의: 바다(북극해)와 해빙' : '??? (항해 1단계 · 부산 출항)',
+          sub: '거점 1 · 대한민국 부산항 출발',
+          desc: pc.arcticDef
+            ? '남극이 두꺼운 얼음으로 덮인 대륙인 것과 달리, 북극은 유라시아와 북아메리카 대륙으로 둘러싸인 거대한 바다(북극해)와 그 위를 떠다니는 바다 얼음(해빙)으로 이루어져 있어요!'
+            : '부산에서 출발하는 아라온호 항해 1단계 퀴즈를 풀면 기록됩니다.',
+          badge: pc.arcticDef ? '항해 일지 기록 ✅' : '미기록',
+          badgeClass: pc.arcticDef ? 'done' : 'todo',
+          photoId: 'araon',
+        },
+        {
+          unlocked: pc.arcticCircle,
+          thumb: PORTRAITS.arcticCircle,
+          title: pc.arcticCircle ? '② 북극권 (북위 66° 33′)과 백야·극야' : '??? (항해 2단계 · 베링 해협)',
+          sub: '거점 2 · 베링 해협 & 북극권 경계선',
+          desc: pc.arcticCircle
+            ? '북위 66° 33′ 위쪽인 북극권에서는 지구의 기울어진 자전축 때문에 여름에는 밤에도 해가 지지 않는 백야, 겨울에는 낮에도 해가 뜨지 않는 극야가 나타나요!'
+            : '베링 해협과 북위 66° 33′ 경계선 항해 2단계 퀴즈를 풀면 기록됩니다.',
+          badge: pc.arcticCircle ? '항해 일지 기록 ✅' : '미기록',
+          badgeClass: pc.arcticCircle ? 'done' : 'todo',
+          photoId: 'midnightSun',
+        },
+        {
+          unlocked: pc.arcticRoute,
+          thumb: PORTRAITS.arcticRoute,
+          title: pc.arcticRoute ? '③ 북극항로(북동항로)와 기후변화' : '??? (항해 3단계 · 북동항로)',
+          sub: '거점 3 · 시베리아 연안 북극항로',
+          desc: pc.arcticRoute
+            ? '부산에서 유럽까지 기존 수에즈 운하 항로(약 2만 km)보다 거리가 약 30% 이상 짧지만, 지구 온난화로 해빙이 녹아 열리는 항로인 만큼 북극곰·물범의 삶터 보전이 함께 중요해요!'
+            : '북극항로 통과 항해 3단계 퀴즈를 풀면 기록됩니다.',
+          badge: pc.arcticRoute ? '항해 일지 기록 ✅' : '미기록',
+          badgeClass: pc.arcticRoute ? 'done' : 'todo',
+          photoId: 'seaIce1980',
+        },
+      ];
     } else if (tab === 'phenomena') {
       const ph = state.phenomena;
       cards = [
@@ -2077,7 +2493,7 @@
           title: ph.patternedGround ? '구조토 (Patterned Ground)' : '??? (툰드라 바닥 돌무늬)',
           sub: '얼었다 녹기를 반복해 생긴 다각형 돌무늬',
           desc: ph.patternedGround
-            ? '영구동토층 위 툰드라 땅이 겨울엔 얼어 부풀고 여름엔 녹기를 수없이 반복하면서, 돌들이 바깥으로 밀려나 다각형 무늬를 만든 거예요!'
+            ? '영구동토층 위 툰드라 땅이 겨울엔 얼고 여름엔 녹기를 반복하면서, 빙하가 나른 돌과 자갈이 바깥으로 밀려나 다각형 무늬를 만든 거예요!'
             : '3번 구역 툰드라 바닥의 다각형 돌무늬(구조토) 지점을 조사해 보세요.',
           badge: ph.patternedGround ? '조사 완료 ✅' : '미조사',
           badgeClass: ph.patternedGround ? 'done' : 'todo',
@@ -2089,11 +2505,11 @@
         {
           unlocked: ind.radioSign,
           thumb: PORTRAITS.radioSign,
-          title: ind.radioSign ? '전파 정숙 구역 (Wi-Fi/BT OFF)' : '??? (기지 앞 표지판)',
-          sub: '북위 78° 55′ 다산과학기지 외부',
+          title: ind.radioSign ? '라디오 사일런스 (Wi-Fi/BT OFF)' : '??? (기지 앞 표지판)',
+          sub: '북위 78° 55′ 뉘올레순(니알슨) 연구 마을',
           desc: ind.radioSign
-            ? '뉘올레순 북극 연구 마을에서는 정밀한 대기·우주 관측 전파가 방해받지 않도록 Wi-Fi와 블루투스를 끄고 생활한답니다!'
-            : '다산과학기지 건물 왼쪽에 세워진 안내 표지판을 읽어 보세요.',
+            ? '뉘올레순(니알슨)에서는 브랜달 VLBI 전파망원경으로 먼 우주 퀘이사를 관측해 지구 움직임과 기후변화를 측정해요! 전파 간섭을 막는 라디오 사일런스 캠페인으로 Wi-Fi와 블루투스를 끈답니다.'
+            : '다산과학기지 왼쪽의 전파 정숙 안내판이나 VLBI 전파망원경을 조사해 보세요.',
           badge: ind.radioSign ? '기록 완료' : '미조사',
           badgeClass: ind.radioSign ? 'done' : 'todo',
         },
@@ -2165,6 +2581,28 @@
           badge: ind.seaIceMonitor ? '기록 완료' : '미조사',
           badgeClass: ind.seaIceMonitor ? 'done' : 'todo',
           photoId: 'seaIce1980',
+        },
+        {
+          unlocked: r.dasanJunior.vlbi,
+          thumb: PORTRAITS.vlbiDish,
+          title: r.dasanJunior.vlbi ? '브랜달 VLBI 전파망원경' : '??? (기지 왼쪽 전파망원경)',
+          sub: '21C 다산주니어 체험 · 라디오 사일런스',
+          desc: r.dasanJunior.vlbi
+            ? 'Wi-Fi와 블루투스를 끈 상태에서 퀘이사 전파를 관측해 지구의 움직임과 장기 기후변화를 정밀하게 측정했어요!'
+            : '기지 왼쪽 브랜달 VLBI 전파망원경에서 라디오 사일런스 관측을 체험해 보세요.',
+          badge: r.dasanJunior.vlbi ? '관측 완료 ✅' : '미체험',
+          badgeClass: r.dasanJunior.vlbi ? 'done' : 'todo',
+        },
+        {
+          unlocked: r.dasanJunior.radiosonde,
+          thumb: PORTRAITS.radiosonde,
+          title: r.dasanJunior.radiosonde ? '기상 관측 풍선 라디오존데' : '??? (기지 앞뜰 발사대)',
+          sub: '21C 다산주니어 체험 · 상층 기상 관측',
+          desc: r.dasanJunior.radiosonde
+            ? '하얀 기상 풍선에 센서를 매달아 16km 성층권까지 띄워 고도별 기온(-56℃)과 기압 변화를 실시간 측정했어요!'
+            : '기지 앞뜰 라디오존데 발사대에서 기상 풍선을 띄워 보세요.',
+          badge: r.dasanJunior.radiosonde ? '관측 완료 ✅' : '미체험',
+          badgeClass: r.dasanJunior.radiosonde ? 'done' : 'todo',
         },
       ];
     } else if (tab === 'iceSoil') {
@@ -2239,6 +2677,17 @@
           badge: c.plankton ? '관찰·방류 완료' : '미발견',
           badgeClass: c.plankton ? 'done' : 'todo',
         },
+        {
+          unlocked: r.dasanJunior.triops,
+          thumb: PORTRAITS.triops,
+          title: r.dasanJunior.triops ? '트리옵스 (살아있는 화석)' : '??? (툰드라 물웅덩이)',
+          sub: '21C 다산주니어 지질 트레킹 발견',
+          desc: r.dasanJunior.triops
+            ? '투구게를 닮은 등딱지를 가진 생물로, 화석 기록이 2억 년 전 트라이아스기까지 올라가는 ‘살아있는 화석’이에요!'
+            : '3번 구역 툰드라 왼쪽 물웅덩이에서 작은 생물 트리옵스를 관찰해 보세요.',
+          badge: r.dasanJunior.triops ? '관찰 완료 ✅' : '미발견',
+          badgeClass: r.dasanJunior.triops ? 'done' : 'todo',
+        },
       ];
     } else if (tab === 'tundraBear') {
       const p = r.tundraPlants.plants;
@@ -2285,7 +2734,7 @@
           title: r.bearWatch.done ? '북극곰 우람이 (원거리 촬영)' : '??? (망원경 촬영 필요)',
           sub: '100m 안전 거리 관측',
           desc: r.bearWatch.done
-            ? '검은 피부와 흰 털, 미끄럼 방지 발바닥 털을 가진 북극곰을 100m 안전 거리 밖에서 촬영했어요! 해빙을 지키는 것이 북극곰을 지키는 길이에요.'
+            ? '투명하고 속이 빈 털(빛을 반사해 하얗게 보임)과 검은 피부, 미끄럼 방지 발바닥 털을 가진 북극곰을 100m 밖에서 촬영했어요! 해빙 보전이 정말 중요해요.'
             : '100m 안전 거리 밖에서 망원경 초점을 맞춰 북극곰을 촬영해 보세요!',
           badge: r.bearWatch.done ? '촬영 기록 완료' : '미발견',
           badgeClass: r.bearWatch.done ? 'done' : 'todo',
@@ -2295,11 +2744,33 @@
           unlocked: true,
           thumb: PORTRAITS.tern,
           title: '북극제비갈매기 티니',
-          sub: '아라온호 얼음 선착장',
+          sub: '뉘올레순(니알슨) 연구 항구',
           desc: '여름은 북극에서, 겨울은 지구 반대편 남극에서 보내며 1년에 약 7만 km를 이동하는 대단한 여행가예요!',
           badge: '선착장 친구',
           badgeClass: 'done',
           photoId: 'tern',
+        },
+        {
+          unlocked: r.dasanJunior.reindeer,
+          thumb: PORTRAITS.reindeer,
+          title: r.dasanJunior.reindeer ? '스발바르 순록 별이' : '??? (툰드라 야생 순록)',
+          sub: '겨울엔 하얀 털 · 여름엔 갈색 털',
+          desc: r.dasanJunior.reindeer
+            ? '겨울엔 눈을 파헤쳐 바위 위 지의류를 먹고 살아요! 계절에 따라 하얀 털과 갈색 털로 옷을 갈아입는답니다.'
+            : '툰드라 서쪽을 거니는 스발바르 순록에게 말을 걸어 보세요!',
+          badge: r.dasanJunior.reindeer ? '만남 완료 ✅' : '미발견',
+          badgeClass: r.dasanJunior.reindeer ? 'done' : 'todo',
+        },
+        {
+          unlocked: r.dasanJunior.fossilStream,
+          thumb: PORTRAITS.fossilStream,
+          title: r.dasanJunior.fossilStream ? '적철석 붉은 강 & 고대 화석' : '??? (툰드라 지질 포인트)',
+          sub: '21C 다산주니어 지질 트레킹',
+          desc: r.dasanJunior.fossilStream
+            ? '적철석 성분으로 붉게 흐르는 강물과 옛날 스발바르가 따뜻했던 시절을 증명하는 고대 화석을 함께 확인했어요!'
+            : '3번 구역 툰드라 동쪽 붉은 강물과 화석 바위를 조사해 보세요.',
+          badge: r.dasanJunior.fossilStream ? '조사 완료 ✅' : '미조사',
+          badgeClass: r.dasanJunior.fossilStream ? 'done' : 'todo',
         },
       ];
     }
@@ -2353,6 +2824,25 @@
   // =========================================================
   // 8. DIALOGUE SYSTEM
   // =========================================================
+  function startDialoguePage(pageIdx) {
+    const d = state.dialogue;
+    d.pageIdx = pageIdx;
+    d.charIdx = 0;
+    d.typingTimer = 0;
+    d.readyDelay = 0;
+    d.spokenPageIdx = pageIdx;
+    ui.dialogueText.textContent = '';
+    ui.pageIndicator.textContent = `${pageIdx + 1} / ${d.pages.length}`;
+    ui.nextArrow.classList.add('hidden-arrow');
+    ui.dialogueActionBtn.classList.add('hidden');
+    ui.portraitFrame.classList.remove('photo-ready');
+    ui.portraitFrame.title = '';
+    ui.dialogueHint.textContent = '클릭 또는 Space로 빠르게 보기';
+    if (!d.isAlert) {
+      tts.speak(d.pages[pageIdx]);
+    }
+  }
+
   function openDialogue(npc, customOptions = null) {
     state.clickTarget = null;
     const d = state.dialogue;
@@ -2360,9 +2850,6 @@
     d.npc = customOptions ? null : npc;
     d.photoId = customOptions ? customOptions.photoId || null : npc.photoId || null;
     d.pages = customOptions ? customOptions.pages : npc.lines;
-    d.pageIdx = 0;
-    d.charIdx = 0;
-    d.typingTimer = 0;
     d.isAlert = customOptions ? !!customOptions.isAlert : false;
     d.voicePitch = customOptions ? customOptions.voicePitch : npc.voicePitch;
     d.action = customOptions ? customOptions.action : npc.missionAction || null;
@@ -2374,14 +2861,8 @@
     ui.speakerTag.textContent = name;
     ui.speakerTag.style.background = tagColor;
     ui.portraitFrame.innerHTML = PORTRAITS[portraitKey] || PORTRAITS.captain;
-    ui.portraitFrame.classList.remove('photo-ready');
-    ui.portraitFrame.title = '';
     ui.dialogueBox.classList.toggle('alert-mode', d.isAlert);
-    ui.dialogueText.textContent = '';
-    ui.pageIndicator.textContent = `1 / ${d.pages.length}`;
-    ui.nextArrow.classList.add('hidden-arrow');
-    ui.dialogueActionBtn.classList.add('hidden');
-    ui.dialogueHint.textContent = '클릭 또는 Space로 빠르게 보기';
+    startDialoguePage(0);
     ui.dialogueOverlay.classList.remove('hidden');
     ui.interactPrompt.classList.add('hidden');
   }
@@ -2390,31 +2871,28 @@
     const d = state.dialogue;
     if (!d.active) return;
 
-    const fullText = d.pages[d.pageIdx];
-    if (d.charIdx < fullText.length) {
-      d.charIdx = fullText.length;
-      ui.dialogueText.textContent = fullText;
-      onDialoguePageFinished();
+    const rawText = d.pages[d.pageIdx] || '';
+    const plainText = stripMarkup(rawText);
+    if (d.charIdx < plainText.length) {
+      d.charIdx = plainText.length;
+      onDialoguePageFinished(0.38);
       return;
     }
 
+    if (d.readyDelay > 0) return;
+
     if (d.pageIdx < d.pages.length - 1) {
-      d.pageIdx++;
-      d.charIdx = 0;
-      d.typingTimer = 0;
-      ui.dialogueText.textContent = '';
-      ui.pageIndicator.textContent = `${d.pageIdx + 1} / ${d.pages.length}`;
-      ui.nextArrow.classList.add('hidden-arrow');
-      ui.dialogueActionBtn.classList.add('hidden');
-      ui.portraitFrame.classList.remove('photo-ready');
-      ui.dialogueHint.textContent = '클릭 또는 Space로 빠르게 보기';
+      startDialoguePage(d.pageIdx + 1);
     } else {
       closeDialogue();
     }
   }
 
-  function onDialoguePageFinished() {
+  function onDialoguePageFinished(guardSeconds = 0.65) {
     const d = state.dialogue;
+    const rawText = d.pages[d.pageIdx] || '';
+    ui.dialogueText.innerHTML = formatRichText(rawText);
+    d.readyDelay = guardSeconds;
     ui.nextArrow.classList.remove('hidden-arrow');
     const isLast = d.pageIdx === d.pages.length - 1;
     ui.dialogueHint.textContent = isLast ? '클릭 또는 Space로 닫기' : '클릭 또는 Space로 다음';
@@ -2444,6 +2922,9 @@
     d.npc = null;
     d.photoId = null;
     d.action = null;
+    d.readyDelay = 0;
+    d.spokenPageIdx = -1;
+    tts.stop();
     ui.portraitFrame.classList.remove('photo-ready');
     ui.dialogueOverlay.classList.add('hidden');
 
@@ -2465,26 +2946,39 @@
         state.playerEmote = { text: '🌌 자연현상 기록!', timer: 1.5 };
       }
     }
+
+    // Recording 21C Dasan Junior field experiences (e.g. Svalbard Reindeer)
+    if (talkedNpc && talkedNpc.dasanJuniorKey) {
+      if (!state.research.dasanJunior[talkedNpc.dasanJuniorKey]) {
+        state.research.dasanJunior[talkedNpc.dasanJuniorKey] = true;
+        sound.playChime();
+        state.playerEmote = { text: '📘 현장 기록!', timer: 1.5 };
+      }
+    }
   }
 
   function updateDialogue(dt) {
     const d = state.dialogue;
     if (!d.active) return;
-    const fullText = d.pages[d.pageIdx];
-    if (d.charIdx < fullText.length) {
+    if (d.readyDelay > 0) {
+      d.readyDelay = Math.max(0, d.readyDelay - dt);
+    }
+    const plainText = stripMarkup(d.pages[d.pageIdx] || '');
+    if (d.charIdx < plainText.length) {
       d.typingTimer += dt;
       const charInterval = 0.025;
-      while (d.typingTimer >= charInterval && d.charIdx < fullText.length) {
+      while (d.typingTimer >= charInterval && d.charIdx < plainText.length) {
         d.typingTimer -= charInterval;
-        const ch = fullText[d.charIdx];
+        const ch = plainText[d.charIdx];
         d.charIdx++;
         if (d.charIdx % 2 === 1 && ch !== ' ' && ch !== '\n') {
           sound.playVoiceBlip(d.voicePitch);
         }
       }
-      ui.dialogueText.textContent = fullText.slice(0, d.charIdx);
-      if (d.charIdx >= fullText.length) {
-        onDialoguePageFinished();
+      if (d.charIdx >= plainText.length) {
+        onDialoguePageFinished(0.65);
+      } else {
+        ui.dialogueText.textContent = plainText.slice(0, d.charIdx);
       }
     }
   }
@@ -2497,6 +2991,7 @@
       state.minigameCleanup();
       state.minigameCleanup = null;
     }
+    tts.stop();
     ui.minigameModal.classList.add('hidden');
     ui.mgStage.innerHTML = '';
     refreshAllProgressUI();
@@ -2524,6 +3019,10 @@
     else if (missionId === 'freezerPhoto') startFreezerPhotoPopup();
     else if (missionId === 'gearGallery') startSafetyGearGalleryPopup();
     else if (missionId === 'seaIceViewer') startSeaIceMonitorPopup();
+    else if (missionId === 'vlbiObservatory') startVlbiObservatoryModal();
+    else if (missionId === 'radiosondeLaunch') startRadiosondeModal();
+    else if (missionId === 'triopsInspect') startTriopsInspectModal();
+    else if (missionId === 'fossilInspect') startFossilStreamModal();
     else if (missionId.startsWith('photo_')) openStandalonePhotoPopup(missionId.slice(6));
   }
 
@@ -3779,37 +4278,399 @@
     updateMicroView();
   }
 
-  // --- MISSION 7 (실내 1F): 진공 챔버 해동 실험 & 산업혁명 이전 vs 현재 막대그래프 비교 ---
+  // --- MISSION 7 (실내 1F): 진공 챔버 해동·성분 분석 & 산업혁명 이전 vs 현재 막대그래프 비교 ---
   function startGasGraphGame() {
     ui.mgKicker.textContent = 'INDOOR MISSION 07 · 1F VACUUM THAW CHAMBER';
-    ui.mgTitle.textContent = '빙하 코어 해동 & 온실가스 막대그래프 비교 실험';
+    ui.mgTitle.textContent = '진공 챔버 얼음 해동 & 성분 분석 실험';
     ui.mgSubtitle.textContent =
-      '채취한 얼음 조각을 진공 챔버에서 녹여 공기를 추출하고, 산업혁명 이전(280ppm) vs 현재(420ppm) 온실가스 막대그래프를 연결하자!';
+      '진공 챔버로 바깥 공기를 막고 얼음을 녹여 여러 성분을 분석한 뒤, 2단계 막대그래프를 완성하자!';
 
     const gState = state.research.gasGraph;
+    if (typeof gState.vacuumSteps !== 'number') gState.vacuumSteps = gState.thawed ? 3 : 0;
+    if (typeof gState.iceMelted !== 'boolean') gState.iceMelted = !!gState.thawed;
+    if (typeof gState.meltProgress !== 'number') gState.meltProgress = gState.thawed ? 1 : 0;
+    if (!gState.captured) {
+      gState.captured = gState.thawed
+        ? { co2: true, ch4: true, dust: true }
+        : { co2: false, ch4: false, dust: false };
+    }
+
+    const choices = [190, 280, 420];
+    let wrongMsg = '';
+    let rafId = null;
+
+    // Animated particles inside the vacuum chamber
+    const roomAir = Array.from({ length: 18 }, (_, i) => ({
+      x: 155 + (i % 6) * 38 + Math.random() * 14,
+      y: 55 + Math.floor(i / 6) * 28 + Math.random() * 14,
+      vx: (Math.random() - 0.5) * 42,
+      vy: (Math.random() - 0.5) * 32,
+    }));
+
+    const orbSpecs = [
+      { key: 'co2', label: 'CO₂', full: '💨 이산화탄소(CO₂)', color: '#4E8DAA', x: 215, y: 74, phase: 0 },
+      { key: 'ch4', label: 'CH₄', full: '🔥 메탄가스(CH₄)', color: '#E07D42', x: 278, y: 58, phase: 2.1 },
+      { key: 'dust', label: '화산재', full: '🌋 화산재·꽃가루', color: '#8C6D52', x: 338, y: 78, phase: 4.2 },
+    ];
+
+    function stopRaf() {
+      if (rafId) {
+        cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+    }
+
+    function captureComponent(key) {
+      if (!gState.iceMelted || gState.meltProgress < 0.85 || gState.captured[key]) return;
+      gState.captured[key] = true;
+      sound.playVoiceBlip(key === 'co2' ? 520 : key === 'ch4' ? 600 : 680);
+      if (gState.captured.co2 && gState.captured.ch4 && gState.captured.dust) {
+        gState.thawed = true;
+        sound.playChime();
+        refreshAllProgressUI();
+      }
+      renderChamber();
+    }
+
+    function drawChamberCanvas(cCtx, w, h, t) {
+      cCtx.clearRect(0, 0, w, h);
+
+      // Background workbench
+      const bgGrad = cCtx.createLinearGradient(0, 0, 0, h);
+      bgGrad.addColorStop(0, '#EDF6FC');
+      bgGrad.addColorStop(1, '#DCECF6');
+      cCtx.fillStyle = bgGrad;
+      cCtx.fillRect(0, 0, w, h);
+
+      cCtx.fillStyle = '#CBB99B';
+      cCtx.fillRect(0, 152, w, 34);
+      cCtx.strokeStyle = '#9A8767';
+      cCtx.lineWidth = 2;
+      cCtx.beginPath();
+      cCtx.moveTo(0, 152);
+      cCtx.lineTo(w, 152);
+      cCtx.stroke();
+
+      // Left: Vacuum Pump + Pipe + Pressure Gauge
+      cCtx.strokeStyle = '#6A7E8C';
+      cCtx.lineWidth = 6;
+      cCtx.beginPath();
+      cCtx.moveTo(86, 128);
+      cCtx.lineTo(154, 128);
+      cCtx.stroke();
+
+      // Pump body
+      cCtx.fillStyle = '#5D7B8E';
+      cCtx.strokeStyle = '#3B5160';
+      cCtx.lineWidth = 2;
+      cCtx.beginPath();
+      cCtx.roundRect(18, 98, 72, 54, 10);
+      cCtx.fill();
+      cCtx.stroke();
+      cCtx.fillStyle = '#FFF9E8';
+      cCtx.font = 'bold 10px sans-serif';
+      cCtx.textAlign = 'center';
+      cCtx.fillText('진공 펌프', 54, 142);
+
+      // Gauge dial
+      const atmList = [1.0, 0.5, 0.15, 0.0];
+      const atm = atmList[Math.min(3, gState.vacuumSteps)];
+      cCtx.fillStyle = '#FFFDF7';
+      cCtx.strokeStyle = '#3B5160';
+      cCtx.lineWidth = 2;
+      cCtx.beginPath();
+      cCtx.arc(54, 62, 26, 0, Math.PI * 2);
+      cCtx.fill();
+      cCtx.stroke();
+
+      const angle = Math.PI * (0.85 + (1 - atm) * 1.3);
+      cCtx.strokeStyle = atm === 0 ? '#3E8E41' : '#D95D4E';
+      cCtx.lineWidth = 2.6;
+      cCtx.beginPath();
+      cCtx.moveTo(54, 62);
+      cCtx.lineTo(54 + Math.cos(angle) * 18, 62 + Math.sin(angle) * 18);
+      cCtx.stroke();
+
+      cCtx.fillStyle = atm === 0 ? '#2A6D2E' : '#8A3B2E';
+      cCtx.font = 'bold 9.5px sans-serif';
+      cCtx.fillText(`${atm.toFixed(2)} atm`, 54, 114);
+      cCtx.fillStyle = atm === 0 ? '#2A6D2E' : '#4A5D68';
+      cCtx.fillText(atm === 0 ? '진공 완료!' : '공기 있음', 54, 30);
+
+      // Right pipe to Gas Analyzer
+      cCtx.strokeStyle = '#6A7E8C';
+      cCtx.lineWidth = 6;
+      cCtx.beginPath();
+      cCtx.moveTo(372, 64);
+      cCtx.lineTo(426, 64);
+      cCtx.lineTo(426, 98);
+      cCtx.stroke();
+
+      // Right: Gas Analyzer Box
+      cCtx.fillStyle = '#425A6D';
+      cCtx.strokeStyle = '#2A3D4D';
+      cCtx.lineWidth = 2;
+      cCtx.beginPath();
+      cCtx.roundRect(410, 44, 114, 108, 12);
+      cCtx.fill();
+      cCtx.stroke();
+
+      cCtx.fillStyle = '#E8F6FF';
+      cCtx.font = 'bold 10.5px sans-serif';
+      cCtx.fillText('질량 성분 분석기', 467, 62);
+
+      const ledItems = [
+        { k: 'co2', txt: 'CO₂ 측정', y: 84, col: '#69C5E8' },
+        { k: 'ch4', txt: 'CH₄ 측정', y: 108, col: '#FF9E57' },
+        { k: 'dust', txt: '화산재·먼지', y: 132, col: '#D6B78D' },
+      ];
+      ledItems.forEach((led) => {
+        const on = gState.captured[led.k];
+        cCtx.fillStyle = on ? '#223A2E' : '#263644';
+        cCtx.beginPath();
+        cCtx.roundRect(420, led.y - 12, 94, 19, 6);
+        cCtx.fill();
+        cCtx.fillStyle = on ? led.col : '#566977';
+        cCtx.beginPath();
+        cCtx.arc(432, led.y - 2.5, 4.5, 0, Math.PI * 2);
+        cCtx.fill();
+        cCtx.fillStyle = on ? '#FFFFFF' : '#8FA2B0';
+        cCtx.font = 'bold 9.5px sans-serif';
+        cCtx.textAlign = 'left';
+        cCtx.fillText(led.txt + (on ? ' ✓' : ''), 442, led.y + 1);
+      });
+      cCtx.textAlign = 'center';
+
+      // Center: Bell Jar Base & Glass Chamber
+      cCtx.fillStyle = '#7E909C';
+      cCtx.strokeStyle = '#4B5B66';
+      cCtx.lineWidth = 2;
+      cCtx.beginPath();
+      cCtx.roundRect(140, 140, 250, 16, 6);
+      cCtx.fill();
+      cCtx.stroke();
+
+      // Heater glow if melting
+      if (gState.iceMelted) {
+        const glowAlpha = 0.28 + Math.sin(t * 6) * 0.1;
+        cCtx.fillStyle = `rgba(245, 138, 66, ${glowAlpha.toFixed(2)})`;
+        cCtx.beginPath();
+        cCtx.roundRect(166, 136, 198, 6, 3);
+        cCtx.fill();
+      }
+
+      // Chamber interior fill (darker/cleaner vacuum vs hazy room air)
+      cCtx.save();
+      cCtx.beginPath();
+      cCtx.moveTo(154, 140);
+      cCtx.lineTo(154, 62);
+      cCtx.quadraticCurveTo(154, 20, 265, 20);
+      cCtx.quadraticCurveTo(376, 20, 376, 62);
+      cCtx.lineTo(376, 140);
+      cCtx.closePath();
+      cCtx.fillStyle = gState.vacuumSteps >= 3 ? 'rgba(218, 243, 255, 0.55)' : 'rgba(195, 214, 224, 0.65)';
+      cCtx.fill();
+      cCtx.strokeStyle = '#6A94AC';
+      cCtx.lineWidth = 2.6;
+      cCtx.stroke();
+      cCtx.clip();
+
+      // Room air particles remaining before full vacuum
+      const remainCount = Math.max(0, Math.round((1 - gState.vacuumSteps / 3) * roomAir.length));
+      for (let i = 0; i < remainCount; i++) {
+        const p = roomAir[i];
+        cCtx.fillStyle = 'rgba(110, 135, 150, 0.65)';
+        cCtx.beginPath();
+        cCtx.arc(p.x, p.y, 3.2, 0, Math.PI * 2);
+        cCtx.fill();
+      }
+
+      // Two ice samples inside jar (shrink as meltProgress rises)
+      const melt = gState.meltProgress;
+      const iceScale = Math.max(0.18, 1 - melt * 0.82);
+
+      // Puddles when melted
+      if (melt > 0.05) {
+        cCtx.fillStyle = 'rgba(130, 205, 238, 0.75)';
+        cCtx.beginPath();
+        cCtx.ellipse(212, 136, 14 + melt * 24, 4 + melt * 3, 0, 0, Math.PI * 2);
+        cCtx.ellipse(318, 136, 14 + melt * 24, 4 + melt * 3, 0, 0, Math.PI * 2);
+        cCtx.fill();
+      }
+
+      // Ice Block 1: 1750s
+      const iw = 44 * iceScale;
+      const ih = 34 * iceScale;
+      cCtx.fillStyle = '#DFF7EF';
+      cCtx.strokeStyle = '#6FA69A';
+      cCtx.lineWidth = 1.8;
+      cCtx.beginPath();
+      cCtx.roundRect(212 - iw / 2, 136 - ih, iw, ih, 5);
+      cCtx.fill();
+      cCtx.stroke();
+
+      // Ice Block 2: 2020s
+      cCtx.fillStyle = '#D5EEFF';
+      cCtx.strokeStyle = '#649AC2';
+      cCtx.beginPath();
+      cCtx.roundRect(318 - iw / 2, 136 - ih, iw, ih, 5);
+      cCtx.fill();
+      cCtx.stroke();
+
+      // Extracted Floating Component Orbs (clickable once melted!)
+      if (gState.iceMelted && melt >= 0.45) {
+        const appear = Math.min(1, (melt - 0.45) / 0.4);
+        orbSpecs.forEach((orb) => {
+          if (gState.captured[orb.key]) return;
+          const oy = orb.y + Math.sin(t * 3 + orb.phase) * 5;
+          cCtx.save();
+          cCtx.globalAlpha = appear;
+          // Glow ring
+          cCtx.fillStyle = 'rgba(255, 240, 140, 0.65)';
+          cCtx.beginPath();
+          cCtx.arc(orb.x, oy, 20 + Math.sin(t * 5 + orb.phase) * 2, 0, Math.PI * 2);
+          cCtx.fill();
+          // Core orb
+          cCtx.fillStyle = orb.color;
+          cCtx.strokeStyle = '#FFFFFF';
+          cCtx.lineWidth = 2;
+          cCtx.beginPath();
+          cCtx.arc(orb.x, oy, 15, 0, Math.PI * 2);
+          cCtx.fill();
+          cCtx.stroke();
+          cCtx.fillStyle = '#FFFFFF';
+          cCtx.font = 'bold 9.5px sans-serif';
+          cCtx.fillText(orb.label, orb.x, oy + 3.5);
+          cCtx.restore();
+        });
+      }
+
+      // Glass shine highlight
+      cCtx.strokeStyle = 'rgba(255,255,255,0.75)';
+      cCtx.lineWidth = 3;
+      cCtx.beginPath();
+      cCtx.moveTo(168, 128);
+      cCtx.lineTo(168, 62);
+      cCtx.quadraticCurveTo(168, 34, 218, 30);
+      cCtx.stroke();
+      cCtx.restore();
+
+      // Labels below ice blocks on chamber baseplate
+      cCtx.fillStyle = '#2B4C3B';
+      cCtx.font = 'bold 9px sans-serif';
+      cCtx.fillText('🌿 1750년경', 212, 151);
+      cCtx.fillStyle = '#284A69';
+      cCtx.fillText('🏭 2020년대', 318, 151);
+
+      // Status banner at top inside canvas
+      cCtx.fillStyle = '#2B495E';
+      cCtx.font = 'bold 10px sans-serif';
+      const topLabel =
+        gState.vacuumSteps < 3
+          ? '바깥 공기 섞임 방지: 진공 펌프로 통 안을 비워 주세요!'
+          : !gState.iceMelted
+            ? '완전 진공(0.00 atm)! 이제 히터로 얼음을 녹이세요!'
+            : !gState.thawed
+              ? '떠오른 3가지 성분 방울(CO₂ · CH₄ · 화산재)을 클릭하세요!'
+              : '성분 분석 완료! 아래 리포트로 2단계 그래프를 완성하세요!';
+      cCtx.fillText(topLabel, 265, 14);
+    }
 
     function renderChamber() {
+      stopRaf();
+      const capturedCount =
+        (gState.captured.co2 ? 1 : 0) +
+        (gState.captured.ch4 ? 1 : 0) +
+        (gState.captured.dust ? 1 : 0);
       const bothMatched = gState.matched.preIndustrial && gState.matched.present;
+      const defaultMsg = bothMatched
+        ? '🎉 막대그래프 비교 완성! 1만 년 전(약 260ppm)·산업혁명 이전(약 280ppm)보다 오늘날(약 420ppm)은 1.5배나 높아졌어요!'
+        : wrongMsg ||
+          (gState.thawed
+            ? '🔬 위 진공 챔버 분석 리포트를 보고, 2단계의 각 시대에 알맞은 CO₂ 농도(ppm) 버튼을 골라 보세요!'
+            : '먼저 1단계 진공 챔버 실험(진공 만들기 → 얼음 해동 → 성분 3종 포집)을 진행해 단서를 얻어 보세요!');
+
+      let controlsHtml = '';
+      if (gState.vacuumSteps < 3) {
+        controlsHtml = `
+          <p style="font-size:0.82rem;color:#335368;margin:4px 0 8px;">
+            지금 통 안엔 <strong>오늘날 공기</strong>가 섞여 있어요! 진공 펌프로 <strong>0.00 atm(진공)</strong>을 만들어 바깥 공기를 차단하세요.
+          </p>
+          <button type="button" id="pumpVacuumBtn" class="primary-cta">
+            💨 진공 펌프 작동! (${gState.vacuumSteps} / 3)
+          </button>
+        `;
+      } else if (!gState.iceMelted) {
+        controlsHtml = `
+          <p style="font-size:0.82rem;color:#275934;margin:4px 0 8px;">
+            <strong>0.00 atm 완전 진공 달성!</strong> 이제 얼음을 서서히 녹여 얼음 속에 갇힌 옛날 공기와 먼지를 꺼내 보세요.
+          </p>
+          <button type="button" id="thawIceBtn" class="primary-cta">
+            🔥 진공 상태에서 얼음 해동 시작!
+          </button>
+        `;
+      } else if (!gState.thawed) {
+        controlsHtml = `
+          <p style="font-size:0.82rem;color:#335368;margin:4px 0 6px;">
+            얼음이 녹으며 성분들이 뿜어져 나왔어요! 위 그림 속 <strong>성분 방울 3개</strong>(또는 아래 버튼)를 눌러 분석기에 담으세요. (${capturedCount} / 3)
+          </p>
+          <div class="capture-chip-row">
+            ${orbSpecs
+              .map(
+                (o) =>
+                  `<button type="button" class="capture-chip ${gState.captured[o.key] ? 'done' : ''}" data-cap="${o.key}" ${gState.captured[o.key] ? 'disabled' : ''}>
+                    ${o.full} ${gState.captured[o.key] ? '✅' : '포집'}
+                  </button>`
+              )
+              .join('')}
+          </div>
+        `;
+      } else {
+        controlsHtml = `
+          <div class="chamber-report-card">
+            <div style="font-family:var(--font-display);font-size:0.95rem;color:#2A571A;">
+              🔬 진공 챔버 성분 분석 리포트 (2단계 실험 단서 획득!)
+            </div>
+            <div class="chamber-report-grid">
+              <div class="chamber-report-item">
+                <strong>💨 이산화탄소(CO₂)</strong><br/>
+                🌿 1750년경: <strong>약 280 ppm</strong><br/>
+                🏭 오늘날: <strong>약 420 ppm</strong>
+              </div>
+              <div class="chamber-report-item">
+                <strong>🔥 메탄가스(CH₄)</strong><br/>
+                과거보다 <strong>2.5배 이상 급증</strong><br/>
+                (가축·습지·화석연료)
+              </div>
+              <div class="chamber-report-item">
+                <strong>🌋 화산재·꽃가루</strong><br/>
+                과거 화산 폭발 연대와<br/>
+                당시 식물·기온까지 확인!
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
       ui.mgStage.innerHTML = `
         <div class="mg-panel">
           <div class="vacuum-chamber-box">
-            <div style="font-family:var(--font-display);font-size:1rem;color:#274B66;margin-bottom:6px;">
-              🧪 1단계: 진공 챔버 빙하 얼음 해동 (${gState.thawed ? '공기 추출 완료 ✅' : '대기 중'})
+            <div style="font-family:var(--font-display);font-size:0.98rem;color:#274B66;margin-bottom:6px;">
+              ⚗️ 1단계: 진공 챔버 얼음 해동 & 다성분 분석 (${gState.thawed ? '분석 완료 ✅' : '진행 중'})
             </div>
-            <p style="font-size:0.84rem;color:#3D586E;margin-bottom:10px;">
-              ${
-                gState.thawed
-                  ? '🫧 뽀글뽀글~ 진공 챔버에서 빙하 얼음이 녹으며 갇혀 있던 CO₂·CH₄ 공기 방울이 분석기로 모였어요!'
-                  : '바깥 공기가 섞이지 않도록 진공 챔버 안에서 빙하 조각을 서서히 녹여 옛날 공기를 뽑아내요.'
-              }
-            </p>
-            <button type="button" id="thawIceBtn" class="${gState.thawed ? 'secondary-cta' : 'primary-cta'}" ${gState.thawed ? 'disabled' : ''}>
-              ${gState.thawed ? '얼음 해동 및 공기 추출 완료! ✅' : '진공 챔버 해동 시작! 🔥🫧'}
-            </button>
+            <div class="chamber-step-pills">
+              <span class="chamber-step-pill ${gState.vacuumSteps >= 3 ? 'done' : 'active'}">1-1 진공 만들기 (${gState.vacuumSteps}/3)</span>
+              <span class="chamber-step-pill ${gState.iceMelted ? 'done' : gState.vacuumSteps >= 3 ? 'active' : ''}">1-2 얼음 해동</span>
+              <span class="chamber-step-pill ${gState.thawed ? 'done' : gState.iceMelted ? 'active' : ''}">1-3 성분 3종 분석 (${capturedCount}/3)</span>
+            </div>
+            <div class="chamber-canvas-wrap">
+              <canvas id="chamberCanvas" width="540" height="186"></canvas>
+            </div>
+            ${controlsHtml}
           </div>
 
-          <div style="font-family:var(--font-display);font-size:1rem;color:#4E4B42;margin-bottom:4px;">
-            📊 2단계: 산업혁명 이전 vs 현재 CO₂ 농도 막대그래프 맞추기
+          <div style="font-family:var(--font-display);font-size:0.98rem;color:#4E4B42;margin-bottom:4px;">
+            📊 2단계: 진공 챔버 분석 결과로 CO₂ 막대그래프 연결하기
           </div>
           <div class="gas-compare-grid">
             <div class="gas-bar-card">
@@ -3817,51 +4678,142 @@
               <div class="gas-bar-meter">
                 <div class="gas-bar-fill" style="height:${gState.matched.preIndustrial ? '58%' : '12%'};background:#67A37E;"></div>
               </div>
-              <button type="button" id="matchPreBtn" class="${gState.matched.preIndustrial ? 'secondary-cta' : 'primary-cta'}" ${!gState.thawed || gState.matched.preIndustrial ? 'disabled' : ''}>
-                ${gState.matched.preIndustrial ? '약 280 ppm 연결됨 ✅' : '약 280 ppm 연결하기'}
-              </button>
+              ${
+                gState.matched.preIndustrial
+                  ? `<button type="button" class="secondary-cta" disabled>약 280 ppm 연결됨 ✅</button>`
+                  : `<div class="gas-choice-row" data-period="pre">
+                      ${choices
+                        .map(
+                          (val) =>
+                            `<button type="button" class="gas-choice-btn" data-period="pre" data-val="${val}" ${!gState.thawed ? 'disabled' : ''}>약 ${val} ppm</button>`
+                        )
+                        .join('')}
+                    </div>`
+              }
             </div>
             <div class="gas-bar-card">
               <div style="font-weight:800;font-size:0.86rem;">🏭 오늘날 (2020년대 현재)</div>
               <div class="gas-bar-meter">
                 <div class="gas-bar-fill" style="height:${gState.matched.present ? '92%' : '12%'};background:#D95D4E;"></div>
               </div>
-              <button type="button" id="matchPresBtn" class="${gState.matched.present ? 'secondary-cta' : 'primary-cta'}" ${!gState.thawed || gState.matched.present ? 'disabled' : ''}>
-                ${gState.matched.present ? '약 420 ppm 연결됨 ✅' : '약 420 ppm 연결하기'}
-              </button>
+              ${
+                gState.matched.present
+                  ? `<button type="button" class="secondary-cta" disabled>약 420 ppm 연결됨 ✅</button>`
+                  : `<div class="gas-choice-row" data-period="pres">
+                      ${choices
+                        .map(
+                          (val) =>
+                            `<button type="button" class="gas-choice-btn" data-period="pres" data-val="${val}" ${!gState.thawed ? 'disabled' : ''}>약 ${val} ppm</button>`
+                        )
+                        .join('')}
+                    </div>`
+              }
             </div>
           </div>
         </div>
-        <div class="mg-feedback" id="gasFeedback">
-          ${bothMatched ? '🎉 막대그래프 비교 완성! 1만 년 전 홀로세 초기(약 260ppm)에 이어 산업혁명 이전(1750년경, 약 280ppm)까지는 안정적이었지만, 오늘날(약 420ppm)엔 1.5배로 크게 높아졌어요!' : '먼저 진공 챔버에서 얼음을 녹인 뒤, 산업혁명 이전(1750년경, 약 280ppm)과 오늘날(약 420ppm) 막대그래프를 연결해 비교해 보자!'}
-        </div>
+        <div class="mg-feedback" id="gasFeedback">${defaultMsg}</div>
         <div style="text-align:center;">
           <button type="button" id="saveGasBtn" class="primary-cta" ${bothMatched ? '' : 'disabled'}>
-            ${bothMatched ? '해동 실험 결과 도감에 기록! 📊' : '해동 및 그래프 비교를 완료하세요'}
+            ${bothMatched ? '해동 실험 결과 도감에 기록! 📊' : '1단계·2단계 실험을 모두 완료하세요'}
           </button>
         </div>
       `;
 
-      document.getElementById('thawIceBtn').addEventListener('click', () => {
-        gState.thawed = true;
-        sound.playChime();
-        refreshAllProgressUI();
-        renderChamber();
+      const chCanvas = document.getElementById('chamberCanvas');
+      const chCtx = chCanvas.getContext('2d');
+      let lastT = performance.now();
+
+      function tickChamber(now) {
+        const dt = Math.min(0.05, (now - lastT) / 1000);
+        lastT = now;
+        const t = now / 1000;
+
+        // Animate modern air molecules gently inside chamber
+        for (const p of roomAir) {
+          p.x += p.vx * dt;
+          p.y += p.vy * dt;
+          if (p.x < 164 || p.x > 366) p.vx *= -1;
+          if (p.y < 36 || p.y > 128) p.vy *= -1;
+        }
+
+        // Smoothly animate melting ice once melted
+        if (gState.iceMelted && gState.meltProgress < 1) {
+          gState.meltProgress = Math.min(1, gState.meltProgress + dt * 0.85);
+        }
+
+        drawChamberCanvas(chCtx, chCanvas.width, chCanvas.height, t);
+        rafId = requestAnimationFrame(tickChamber);
+      }
+      rafId = requestAnimationFrame(tickChamber);
+      state.minigameCleanup = stopRaf;
+
+      chCanvas.addEventListener('click', (e) => {
+        if (!gState.iceMelted || gState.meltProgress < 0.45) return;
+        const rect = chCanvas.getBoundingClientRect();
+        const cx = ((e.clientX - rect.left) / rect.width) * chCanvas.width;
+        const cy = ((e.clientY - rect.top) / rect.height) * chCanvas.height;
+        const tNow = performance.now() / 1000;
+        for (const orb of orbSpecs) {
+          if (gState.captured[orb.key]) continue;
+          const oy = orb.y + Math.sin(tNow * 3 + orb.phase) * 5;
+          if (Math.hypot(cx - orb.x, cy - oy) <= 28) {
+            captureComponent(orb.key);
+            break;
+          }
+        }
       });
 
-      document.getElementById('matchPreBtn').addEventListener('click', () => {
-        gState.matched.preIndustrial = true;
-        sound.playVoiceBlip(460);
-        renderChamber();
+      const pumpBtn = document.getElementById('pumpVacuumBtn');
+      if (pumpBtn) {
+        pumpBtn.addEventListener('click', () => {
+          gState.vacuumSteps = Math.min(3, gState.vacuumSteps + 1);
+          sound.playVoiceBlip(360 + gState.vacuumSteps * 85);
+          renderChamber();
+        });
+      }
+
+      const thawBtn = document.getElementById('thawIceBtn');
+      if (thawBtn) {
+        thawBtn.addEventListener('click', () => {
+          gState.iceMelted = true;
+          gState.meltProgress = 0.05;
+          sound.playChime();
+          renderChamber();
+        });
+      }
+
+      ui.mgStage.querySelectorAll('.capture-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          captureComponent(chip.dataset.cap);
+        });
       });
 
-      document.getElementById('matchPresBtn').addEventListener('click', () => {
-        gState.matched.present = true;
-        sound.playVoiceBlip(610);
-        renderChamber();
+      ui.mgStage.querySelectorAll('.gas-choice-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const period = btn.dataset.period;
+          const val = Number(btn.dataset.val);
+          const expected = period === 'pre' ? 280 : 420;
+          if (val === expected) {
+            if (period === 'pre') gState.matched.preIndustrial = true;
+            else gState.matched.present = true;
+            wrongMsg = '';
+            sound.playVoiceBlip(period === 'pre' ? 460 : 610);
+            renderChamber();
+          } else {
+            btn.classList.add('wrong');
+            sound.playAlert();
+            const fb = document.getElementById('gasFeedback');
+            wrongMsg =
+              period === 'pre'
+                ? '💡 힌트: 위 진공 챔버 성분 분석 리포트에서 1750년경 CO₂ 수치를 확인해 보세요!'
+                : '💡 힌트: 위 진공 챔버 성분 분석 리포트에서 오늘날 CO₂ 수치를 확인해 보세요!';
+            if (fb) fb.textContent = wrongMsg;
+          }
+        });
       });
 
       document.getElementById('saveGasBtn').addEventListener('click', () => {
+        stopRaf();
         completeMission('gasGraph');
         closeMinigame();
         openDialogue(null, {
@@ -3871,7 +4823,8 @@
           photoId: 'iceCore',
           voicePitch: 450,
           pages: [
-            '진공 챔버 해동 실험과 280ppm vs 420ppm 막대그래프 비교가 완벽해! 지구의 온도를 지키기 위해 에너지를 아껴 쓰자!',
+            '[[진공 챔버]]로 바깥 공기를 막고 CO₂·CH₄·화산재까지 완벽히 분석했어!',
+            '1750년경 [[280ppm]]에서 오늘날 [[420ppm]]으로 급증한 만큼 [[에너지]]를 아껴 쓰자!',
           ],
         });
       });
@@ -3946,12 +4899,15 @@
 
     function renderMidnightQuiz() {
       const options = [
-        { text: '① 달이 태양 빛을 반사해서 밤에도 비추기 때문이에요!', correct: false },
+        { text: '① 달이 태양 빛을 반사해서 밤에도 비추기 때문이에요!', correct: false, clueKey: 'tilt' },
         { text: '② 지구의 자전축이 기울어진 채 공전하기 때문이에요!', correct: true },
-        { text: '③ 북극 바다의 얼음이 햇빛을 저장해 두었다가 내뿜기 때문이에요!', correct: false },
+        { text: '③ 북극 바다의 얼음이 햇빛을 저장해 두었다가 내뿜기 때문이에요!', correct: false, clueKey: 'tilt' },
       ];
+      const clueRaw =
+        '💡 핵심 단서: 지구는 <<tilt|[[자전축이 23.5° 기울어진 채 공전]]>>하기 때문에 여름 북극은 밤 12시에도 계속 햇빛을 받아요!';
       ui.mgStage.innerHTML = `
         <div class="quiz-box">
+          <div class="quiz-clue-note" id="midnightClueBox">${formatRichText(clueRaw)}</div>
           <div class="quiz-question">Q. 밤 12시인데도 해가 지지 않는 ‘백야 현상’은 왜 일어날까요?</div>
           <div class="quiz-options">
             ${options
@@ -3965,35 +4921,35 @@
         <div class="mg-feedback" id="midnightQuizMsg">정답을 골라 보세요!</div>
       `;
 
-      ui.mgStage.querySelectorAll('.quiz-option-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const idx = Number(btn.dataset.qidx);
+      const cleanupQuiz = attachGuardedQuiz({
+        buttons: Array.from(ui.mgStage.querySelectorAll('.quiz-option-btn')),
+        options,
+        msgEl: document.getElementById('midnightQuizMsg'),
+        clueContainer: document.getElementById('midnightClueBox'),
+        defaultWrongMsg: '지구가 기울어진 채 돌고 있다는 단서를 읽어 보세요!',
+        onCorrect: () => {
+          state.phenomena.midnightSun = true;
+          sound.playChime();
+          refreshAllProgressUI();
           const msgEl = document.getElementById('midnightQuizMsg');
-          if (options[idx].correct) {
-            btn.classList.add('correct');
-            state.phenomena.midnightSun = true;
-            sound.playChime();
-            refreshAllProgressUI();
+          if (msgEl) {
             msgEl.innerHTML =
-              '🎉 <strong>정답이에요!</strong> 지구가 23.5° 기울어진 채 태양 주위를 돌기 때문에 여름에는 북극이 계속 햇빛을 받는답니다! 도감에 등록되었어요!';
-            setTimeout(() => {
-              if (!ui.minigameModal.classList.contains('hidden')) {
-                const finBtn = document.createElement('button');
-                finBtn.type = 'button';
-                finBtn.className = 'primary-cta';
-                finBtn.style.marginTop = '10px';
-                finBtn.textContent = '도감 확인하고 닫기 📘';
-                finBtn.addEventListener('click', closeMinigame);
-                ui.mgStage.appendChild(finBtn);
-              }
-            }, 150);
-          } else {
-            btn.classList.add('wrong');
-            sound.playAlert();
-            msgEl.textContent = '아쉬워요! 지구가 기울어진 채 돌고 있다는 힌트를 떠올려 다시 골라 볼까요?';
+              '🎉 <strong>정답이에요!</strong> 지구가 23.5° 기울어진 채 공전하기 때문에 여름 북극은 밤에도 밝답니다! 도감에 등록되었어요!';
           }
-        });
+          setTimeout(() => {
+            if (!ui.minigameModal.classList.contains('hidden')) {
+              const finBtn = document.createElement('button');
+              finBtn.type = 'button';
+              finBtn.className = 'primary-cta';
+              finBtn.style.marginTop = '10px';
+              finBtn.textContent = '도감 확인하고 닫기 📘';
+              finBtn.addEventListener('click', closeMinigame);
+              ui.mgStage.appendChild(finBtn);
+            }
+          }, 150);
+        },
       });
+      state.minigameCleanup = cleanupQuiz;
     }
 
     if (state.phenomena.midnightSun) renderMidnightQuiz();
@@ -4082,12 +5038,15 @@
         state.minigameCleanup = null;
       }
       const options = [
-        { text: '① 바닷물이 하늘로 증발하면서 무지개처럼 꺾여서 생겨요!', correct: false },
+        { text: '① 바닷물이 하늘로 증발하면서 무지개처럼 꺾여서 생겨요!', correct: false, clueKey: 'solar' },
         { text: '② 태양풍 입자와 지구 상공의 산소·질소 대기!', correct: true },
-        { text: '③ 빙하가 서로 부딪힐 때 생기는 얼음 번개 때문이에요!', correct: false },
+        { text: '③ 빙하가 서로 부딪힐 때 생기는 얼음 번개 때문이에요!', correct: false, clueKey: 'solar' },
       ];
+      const clueRaw =
+        '💡 핵심 단서: 우주에서 날아온 <<solar|[[태양풍 입자]]가 지구 상공의 [[산소·질소 대기]]와 충돌>>하면 초록·보라빛 빛이 난답니다!';
       ui.mgStage.innerHTML = `
         <div class="quiz-box">
+          <div class="quiz-clue-note" id="auroraClueBox">${formatRichText(clueRaw)}</div>
           <div class="quiz-question">📸 오로라 촬영 성공! Q. 오로라의 초록빛과 보라빛은 무엇이 충돌해서 생길까요?</div>
           <div class="quiz-options">
             ${options
@@ -4101,49 +5060,49 @@
         <div class="mg-feedback" id="auroraQuizMsg">정답을 골라 보세요!</div>
       `;
 
-      ui.mgStage.querySelectorAll('.quiz-option-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const idx = Number(btn.dataset.aidx);
+      const cleanupQuiz = attachGuardedQuiz({
+        buttons: Array.from(ui.mgStage.querySelectorAll('.quiz-option-btn')),
+        options,
+        msgEl: document.getElementById('auroraQuizMsg'),
+        clueContainer: document.getElementById('auroraClueBox'),
+        defaultWrongMsg: '우주에서 날아온 태양풍 입자와 대기 공기를 확인해 보세요!',
+        onCorrect: () => {
+          state.phenomena.aurora = true;
+          sound.playChime();
+          refreshAllProgressUI();
+          const auroraPhoto = getPhotoById('aurora');
           const msgEl = document.getElementById('auroraQuizMsg');
-          if (options[idx].correct) {
-            btn.classList.add('correct');
-            state.phenomena.aurora = true;
-            sound.playChime();
-            refreshAllProgressUI();
-            const auroraPhoto = getPhotoById('aurora');
+          if (msgEl) {
             msgEl.innerHTML =
               '🎉 <strong>정답이에요!</strong> 태양풍 입자가 지구 상공의 산소(초록)와 질소(보라) 공기와 부딪혀 빛을 낸답니다!';
-            setTimeout(() => {
-              if (!ui.minigameModal.classList.contains('hidden')) {
-                const photoBox = document.createElement('div');
-                photoBox.className = 'mg-panel';
-                photoBox.style.marginTop = '10px';
-                photoBox.innerHTML = `
-                  <div style="font-family:var(--font-display);font-size:1rem;color:#49453B;margin-bottom:8px;">
-                    📸 실제 스발바르 밤하늘 오로라 현장 사진
-                  </div>
-                  ${renderRealPhotoHtml(auroraPhoto)}
-                  <p style="font-size:0.8rem;color:#5D646B;margin-top:6px;">${auroraPhoto.caption}</p>
-                `;
-                attachPhotoFallbacks(photoBox);
-                ui.mgStage.appendChild(photoBox);
-
-                const finBtn = document.createElement('button');
-                finBtn.type = 'button';
-                finBtn.className = 'primary-cta';
-                finBtn.style.marginTop = '10px';
-                finBtn.textContent = '도감 확인하고 닫기 📘';
-                finBtn.addEventListener('click', closeMinigame);
-                ui.mgStage.appendChild(finBtn);
-              }
-            }, 150);
-          } else {
-            btn.classList.add('wrong');
-            sound.playAlert();
-            msgEl.textContent = '아쉬워요! 우주에서 날아오는 태양풍 입자와 지구 공기를 떠올려 다시 골라 볼까요?';
           }
-        });
+          setTimeout(() => {
+            if (!ui.minigameModal.classList.contains('hidden')) {
+              const photoBox = document.createElement('div');
+              photoBox.className = 'mg-panel';
+              photoBox.style.marginTop = '10px';
+              photoBox.innerHTML = `
+                <div style="font-family:var(--font-display);font-size:1rem;color:#49453B;margin-bottom:8px;">
+                  📸 실제 스발바르 밤하늘 오로라 현장 사진
+                </div>
+                ${renderRealPhotoHtml(auroraPhoto)}
+                <p style="font-size:0.8rem;color:#5D646B;margin-top:6px;">${auroraPhoto.caption}</p>
+              `;
+              attachPhotoFallbacks(photoBox);
+              ui.mgStage.appendChild(photoBox);
+
+              const finBtn = document.createElement('button');
+              finBtn.type = 'button';
+              finBtn.className = 'primary-cta';
+              finBtn.style.marginTop = '10px';
+              finBtn.textContent = '도감 확인하고 닫기 📘';
+              finBtn.addEventListener('click', closeMinigame);
+              ui.mgStage.appendChild(finBtn);
+            }
+          }, 150);
+        },
       });
+      state.minigameCleanup = cleanupQuiz;
     }
 
     if (state.phenomena.aurora) renderAuroraQuiz();
@@ -4256,6 +5215,188 @@
     attachPhotoFallbacks(ui.mgStage);
     document.getElementById('closeGearGalleryBtn').addEventListener('click', closeMinigame);
     refreshAllProgressUI();
+  }
+
+  // --- 21C 다산주니어 체험 1: 브랜달 VLBI 전파망원경 & 라디오 사일런스 ---
+  function startVlbiObservatoryModal() {
+    ui.mgKicker.textContent = '21C DASAN JUNIOR · BRANDAL VLBI OBSERVATORY';
+    ui.mgTitle.textContent = '브랜달 VLBI 전파망원경 & 라디오 사일런스';
+    ui.mgSubtitle.textContent =
+      'Wi-Fi·블루투스 전파를 끄고(라디오 사일런스), 수십억 광년 떨어진 퀘이사 신호를 관측해 보자!';
+
+    let radioOff = state.research.dasanJunior.vlbi;
+    let locked = state.research.dasanJunior.vlbi;
+
+    function renderVlbi() {
+      const waveDots = radioOff
+        ? '▁▂▃▆▇█▇▆▃▂▁ (깨끗한 퀘이사 전파 수신!)'
+        : '▆▂█▃▇▁█▆▂▇█ (Wi-Fi/블루투스 잡음 섞임!)';
+      ui.mgStage.innerHTML = `
+        <div class="mg-panel" style="text-align:center;">
+          <div style="margin-bottom:8px;">${PORTRAITS.vlbiDish}</div>
+          <div class="quiz-clue-note" style="text-align:left;">
+            📡 <strong>VLBI(초장기선 전파간섭계)</strong>는 지구 곳곳의 망원경으로 먼 <strong>퀘이사</strong> 전파를 동시에 받아 지구의 움직임과 장기 기후 변화를 측정해요. 그래서 뉘올레순(니알슨) 마을 전체는 <strong>라디오 사일런스(Wi-Fi/BT OFF)</strong>를 지킨답니다!
+          </div>
+          <div style="background:#10253A;color:${radioOff ? '#8FF2B5' : '#FF9688'};padding:12px;border-radius:14px;font-weight:800;margin-bottom:10px;border:2px solid #4A7D9E;">
+            ${waveDots}
+          </div>
+          <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
+            <button type="button" id="vlbiSilenceBtn" class="${radioOff ? 'secondary-cta' : 'primary-cta'}" ${radioOff ? 'disabled' : ''}>
+              ${radioOff ? '📵 라디오 사일런스 적용 완료 ✅' : '📵 Wi-Fi / 블루투스 끄기'}
+            </button>
+            <button type="button" id="vlbiLockBtn" class="primary-cta" ${!radioOff || locked ? 'disabled' : ''}>
+              ${locked ? '퀘이사 신호 기록 완료! ✅' : '🛰️ 퀘이사 전파 관측·도감 저장'}
+            </button>
+          </div>
+        </div>
+        <div class="mg-feedback" id="vlbiMsg">
+          ${locked ? '🎉 깨끗한 우주 전파로 지구 움직임과 기후 데이터를 도감에 기록했어요!' : '먼저 Wi-Fi/블루투스를 꺼서 전파 잡음을 없애 보세요!'}
+        </div>
+        <div style="text-align:center;">
+          <button type="button" id="closeVlbiBtn" class="secondary-cta">닫고 탐험 이어하기</button>
+        </div>
+      `;
+
+      document.getElementById('vlbiSilenceBtn').addEventListener('click', () => {
+        radioOff = true;
+        sound.playVoiceBlip(520);
+        renderVlbi();
+      });
+
+      document.getElementById('vlbiLockBtn').addEventListener('click', () => {
+        locked = true;
+        state.research.dasanJunior.vlbi = true;
+        state.research.indoorItems.radioSign = true;
+        sound.playChime();
+        refreshAllProgressUI();
+        renderVlbi();
+      });
+
+      document.getElementById('closeVlbiBtn').addEventListener('click', closeMinigame);
+    }
+
+    renderVlbi();
+  }
+
+  // --- 21C 다산주니어 체험 2: 기상 관측 풍선 라디오존데 띄우기 ---
+  function startRadiosondeModal() {
+    ui.mgKicker.textContent = '21C DASAN JUNIOR · RADIOSONDE WEATHER BALLOON';
+    ui.mgTitle.textContent = '기상 관측 풍선 ‘라디오존데’ 날리기';
+    ui.mgSubtitle.textContent =
+      '커다란 흰 풍선에 관측 센서를 매달아 하늘 높이 띄워, 고도별 기온·기압 변화를 측정해 보자!';
+
+    let step = state.research.dasanJunior.radiosonde ? 2 : 0;
+    const stages = [
+      { alt: '지상 0 km (다산기지 마당)', temp: '-4℃', hpa: '1012 hPa', note: '발사 준비 완료! 풍선 아래 주황색 센서 상자(라디오존데)가 실시간 날씨를 기지로 보내요.' },
+      { alt: '대류권 6 km (구름 위)', temp: '-31℃', hpa: '470 hPa', note: '풍선이 위로 올라갈수록 공기가 희박해지고 기온이 뚝 떨어지고 있어요!' },
+      { alt: '성층권 16 km (관측 완료!)', temp: '-56℃', hpa: '95 hPa', note: '🎉 성층권까지 올라가 북극 상공의 온도·바람·습도 자료를 도감에 안전하게 기록했어요!' },
+    ];
+
+    function renderBalloon() {
+      const cur = stages[step];
+      ui.mgStage.innerHTML = `
+        <div class="mg-panel" style="text-align:center;">
+          <div style="margin-bottom:8px;">${PORTRAITS.radiosonde}</div>
+          <div style="background:#EDF6FC;border:2px solid #96C0D6;border-radius:14px;padding:12px;margin-bottom:10px;">
+            <div style="font-family:var(--font-display);font-size:1.05rem;color:#234B69;">📍 고도: ${cur.alt}</div>
+            <div style="margin-top:6px;font-weight:700;color:#395A72;">🌡️ 기온: <strong>${cur.temp}</strong> · 🌬️ 기압: <strong>${cur.hpa}</strong></div>
+          </div>
+          <button type="button" id="launchBalloonBtn" class="${step >= 2 ? 'secondary-cta' : 'primary-cta'}" ${step >= 2 ? 'disabled' : ''}>
+            ${step >= 2 ? '라디오존데 상층 관측 완료 ✅' : '🎈 라디오존데 더 높이 날리기!'}
+          </button>
+        </div>
+        <div class="mg-feedback">${cur.note}</div>
+        <div style="text-align:center;">
+          <button type="button" id="closeBalloonBtn" class="secondary-cta">닫고 탐험 이어하기</button>
+        </div>
+      `;
+
+      document.getElementById('launchBalloonBtn').addEventListener('click', () => {
+        step = Math.min(2, step + 1);
+        sound.playVoiceBlip(460 + step * 95);
+        if (step >= 2) {
+          state.research.dasanJunior.radiosonde = true;
+          sound.playChime();
+          refreshAllProgressUI();
+        }
+        renderBalloon();
+      });
+
+      document.getElementById('closeBalloonBtn').addEventListener('click', closeMinigame);
+    }
+
+    renderBalloon();
+  }
+
+  // --- 21C 다산주니어 체험 3: 살아있는 화석 트리옵스(Triops) 관찰 ---
+  function startTriopsInspectModal() {
+    ui.mgKicker.textContent = '21C DASAN JUNIOR · LIVING FOSSIL TRIOPS';
+    ui.mgTitle.textContent = '툰드라 물웅덩이의 살아있는 화석 · 트리옵스';
+    ui.mgSubtitle.textContent =
+      '투구게처럼 단단한 등딱지를 지닌 트리옵스(Triops)를 확대경으로 관찰해 도감에 기록하자!';
+
+    const done = state.research.dasanJunior.triops;
+    ui.mgStage.innerHTML = `
+      <div class="mg-panel" style="text-align:center;">
+        <div style="margin-bottom:10px;">${PORTRAITS.triops}</div>
+        <div class="quiz-clue-note" style="text-align:left;">
+          🦐 <strong>트리옵스(Triops)</strong>는 투구게를 닮은 등딱지가 특징이며, 화석 기록이 무려 <strong>2억 년 전 트라이아스기</strong>까지 올라가는 ‘살아있는 화석’이에요! 차가운 북극 툰드라의 얕은 물웅덩이에서 짧은 여름 동안 부지런히 살아간답니다.
+        </div>
+        <button type="button" id="saveTriopsBtn" class="${done ? 'secondary-cta' : 'primary-cta'}" ${done ? 'disabled' : ''}>
+          ${done ? '트리옵스 관찰 도감 기록 완료 ✅' : '🔍 트리옵스 특징 확인·도감에 기록!'}
+        </button>
+      </div>
+      <div style="text-align:center;margin-top:8px;">
+        <button type="button" id="closeTriopsBtn" class="secondary-cta">닫고 탐험 이어하기</button>
+      </div>
+    `;
+
+    document.getElementById('saveTriopsBtn').addEventListener('click', () => {
+      state.research.dasanJunior.triops = true;
+      sound.playChime();
+      refreshAllProgressUI();
+      startTriopsInspectModal();
+    });
+    document.getElementById('closeTriopsBtn').addEventListener('click', closeMinigame);
+  }
+
+  // --- 21C 다산주니어 체험 4: 적철석 붉은 강물 & 고대 스발바르 화석 ---
+  function startFossilStreamModal() {
+    ui.mgKicker.textContent = '21C DASAN JUNIOR · GEOLOGY TREKKING';
+    ui.mgTitle.textContent = '적철석 붉은 강물 & 스발바르 고대 화석';
+    ui.mgSubtitle.textContent =
+      '왜 강물이 붉게 보이고, 추운 북극 바위에서 옛날 따뜻한 시절 화석이 나오는지 알아보자!';
+
+    const done = state.research.dasanJunior.fossilStream;
+    ui.mgStage.innerHTML = `
+      <div class="mg-panel" style="text-align:center;">
+        <div style="margin-bottom:10px;">${PORTRAITS.fossilStream}</div>
+        <div class="chamber-report-grid" style="grid-template-columns:repeat(2,1fr);text-align:left;margin-bottom:10px;">
+          <div class="chamber-report-item">
+            <strong>💧 왜 강물이 붉은색일까요?</strong><br/>
+            바위 속 철 광물인 <strong>적철석(산화철)</strong>이 녹아 물과 만나 붉은빛을 띠기 때문이에요!
+          </div>
+          <div class="chamber-report-item">
+            <strong>🪨 왜 화석이 많이 나올까요?</strong><br/>
+            먼 옛날엔 스발바르도 지금보다 훨씬 <strong>따뜻한 바다·숲</strong>이었음을 보여 주는 지질 타임캡슐이에요!
+          </div>
+        </div>
+        <button type="button" id="saveFossilBtn" class="${done ? 'secondary-cta' : 'primary-cta'}" ${done ? 'disabled' : ''}>
+          ${done ? '지질·화석 조사 도감 기록 완료 ✅' : '🪨 적철석·화석 단서 도감에 기록!'}
+        </button>
+      </div>
+      <div style="text-align:center;margin-top:8px;">
+        <button type="button" id="closeFossilBtn" class="secondary-cta">닫고 탐험 이어하기</button>
+      </div>
+    `;
+
+    document.getElementById('saveFossilBtn').addEventListener('click', () => {
+      state.research.dasanJunior.fossilStream = true;
+      sound.playChime();
+      refreshAllProgressUI();
+      startFossilStreamModal();
+    });
+    document.getElementById('closeFossilBtn').addEventListener('click', closeMinigame);
   }
 
   // --- 2F Arctic Sea Ice Satellite Map Interactive Slider Viewer ---
@@ -4377,8 +5518,8 @@
       e.preventDefault();
     }
 
-    if (state.mode === 'welcome') {
-      if (k === 'enter' || k === ' ') startGame();
+    if (state.mode === 'welcome' || state.mode === 'prologue') {
+      if (state.mode === 'welcome' && (k === 'enter' || k === ' ')) startGame();
       return;
     }
 
@@ -4560,8 +5701,9 @@
     if (npc.dynamicClock) {
       const tInfo = formatKstAndSvalbard();
       npc.lines = [
-        `🕰️ 두 개의 벽시계가 나란히 걸려 있어요! 스발바르는 겨울 표준시 기준 8시간(여름 서머타임 기간에는 7시간) 느려요. 지금은 ${tInfo.isDst ? '서머타임 기간이라 7시간' : '겨울 표준시라 8시간'} 차이로 서울 ${tInfo.kstStr}, 스발바르 ${tInfo.svalStr}이에요!`,
-        '지구가 둥글어서 시간 차이가 날 뿐만 아니라, 북극은 여름엔 해가 지지 않는 ‘백야’, 겨울엔 깜깜한 ‘극야’가 찾아온답니다!',
+        `🕰️ 스발바르는 겨울엔 [[8시간]], 여름 서머타임엔 [[7시간]] 한국보다 느려요.`,
+        `지금은 서울 [[${tInfo.kstStr}]], 스발바르 [[${tInfo.svalStr}]] (${tInfo.diffHours}시간 차이)예요!`,
+        '북극은 여름엔 해가 안 지는 [[백야]], 겨울엔 깜깜한 [[극야]]도 나타난답니다!',
       ];
     }
     openDialogue(npc);
@@ -4580,6 +5722,7 @@
     state.started = false;
     state.keys.clear();
     ui.welcomeModal.classList.add('hidden');
+    ui.prologueOverlay.classList.add('hidden');
     setExploreHudVisible(false);
     ui.introOverlay.classList.remove('hidden');
 
@@ -4742,10 +5885,254 @@
     updateIntroHudUI(true);
   }
 
+  function startRoutePrologue() {
+    state.mode = 'prologue';
+    state.started = false;
+    state.keys.clear();
+    ui.welcomeModal.classList.add('hidden');
+    ui.introOverlay.classList.add('hidden');
+    setExploreHudVisible(false);
+    ui.prologueOverlay.classList.remove('hidden');
+
+    const stops = [
+      {
+        cardKey: 'arcticDef',
+        stepNum: 1,
+        shipPos: { x: 562, y: 262 },
+        kicker: '거점 1 · 대한민국 부산항 출항',
+        title: '북극의 지리적 특징',
+        factLines: [
+          '남극은 두꺼운 얼음으로 덮인 [[얼음 대륙]]이에요.',
+          '반면 북극은 <<sea|대륙으로 둘러싸인 거대한 바다([[북극해]])와 [[바다 얼음(해빙)]]>>이에요.',
+        ],
+        question: 'Q. 남극과 비교한 ‘북극’의 특징으로 알맞은 것은?',
+        options: [
+          { text: '① 펭귄이 많이 사는 거대한 얼음 대륙이다.', correct: false, clueKey: 'sea' },
+          { text: '② 대륙으로 둘러싸인 거대한 바다(북극해)와 바다 얼음으로 이루어져 있다.', correct: true },
+          { text: '③ 일 년 내내 해가 뜨지 않아 식물이 전혀 자라지 못한다.', correct: false, clueKey: 'sea' },
+        ],
+        correctNote: '정답! 북극은 북극해와 해빙으로 이루어져 있어 북극곰·물범이 살아요. 이제 베링 해협으로 출항해요!',
+        nextLabel: '베링 해협 · 북극권으로 출항! 🚢',
+      },
+      {
+        cardKey: 'arcticCircle',
+        stepNum: 2,
+        shipPos: { x: 618, y: 120 },
+        kicker: '거점 2 · 베링 해협 통과 & 북위 66° 33′ 북극권 진입',
+        title: '북극의 범위와 기후',
+        factLines: [
+          '베링 해협을 지나 북위 66° 33′의 [[북극권]] 경계선을 넘었어요!',
+          '기울어진 자전축 때문에 <<polar|여름에는 해가 안 지는 [[백야]], 겨울에는 깜깜한 [[극야]]>>가 나타나요.',
+        ],
+        question: 'Q. 지도에서 북극의 기준이 되는 ‘북극권(북위 66° 33′)’ 안쪽에서 나타나는 현상은?',
+        options: [
+          { text: '① 일 년 내내 낮과 밤의 길이가 항상 12시간으로 같다.', correct: false, clueKey: 'polar' },
+          { text: '② 여름에는 백야, 겨울에는 극야 현상이 나타난다.', correct: true },
+          { text: '③ 적도처럼 일 년 내내 비가 많이 내리는 열대 기후가 나타난다.', correct: false, clueKey: 'polar' },
+        ],
+        correctNote: '정답! 기울어진 자전축 덕분에 북극권에선 여름 백야·겨울 극야가 생겨요. 이제 북극항로로 출발!',
+        nextLabel: '시베리아 연안 북극항로로 항해! 🧭',
+      },
+      {
+        cardKey: 'arcticRoute',
+        stepNum: 3,
+        shipPos: { x: 255, y: 66 },
+        kicker: '거점 3 · 북극항로(북동항로) 통과',
+        title: '북극항로의 명암과 기후변화',
+        factLines: [
+          '[[북극항로]]는 기존 수에즈 항로보다 거리가 약 [[30% 이상]] 짧아요.',
+          '<<warm|[[지구 온난화]]로 해빙이 녹아 항로가 열리지만, 북극 동물 삶터가 사라지는 [[기후 위기]]>> 신호예요.',
+        ],
+        question: 'Q. 최근 부산에서 출발하는 ‘북극항로’가 열리고 있는 가장 큰 이유와 우리가 기억해야 할 점은?',
+        options: [
+          { text: '① 북극의 얼음이 갑자기 두꺼워져서 배가 다니기 좋아졌기 때문이다.', correct: false, clueKey: 'warm' },
+          { text: '② 지구 온난화로 북극 바다 얼음(해빙)이 녹고 있기 때문이며, 북극 생태계 보전이 함께 중요하다.', correct: true },
+          { text: '③ 바닷물이 모두 민물로 바뀌어 얼음이 얼지 않기 때문이다.', correct: false, clueKey: 'warm' },
+        ],
+        correctNote: '정답! 3가지 기초 상식을 도감에 기록했어요. 이제 북극해 해빙을 깨며 다산과학기지로 출발해요!',
+        nextLabel: '북극해 해빙 쇄빙 항해 시작! 🧊🚢',
+      },
+    ];
+
+    let stopIdx = 0;
+    let quizSolved = false;
+    let shipX = stops[0].shipPos.x;
+    let shipY = stops[0].shipPos.y;
+    let animRaf = null;
+    let cleanupPrologueQuiz = null;
+
+    function renderPrologueStage() {
+      if (cleanupPrologueQuiz) {
+        cleanupPrologueQuiz();
+        cleanupPrologueQuiz = null;
+      }
+      const s = stops[stopIdx];
+      ui.prologueCounter.textContent = `거점 ${s.stepNum} / 3`;
+      ui.prologuePips.forEach((pip, idx) => {
+        pip.classList.toggle('broken', idx < stopIdx || (idx === stopIdx && quizSolved));
+      });
+
+      const targetX = s.shipPos.x;
+      const targetY = s.shipPos.y;
+      const factHtml = `<ul class="voyage-fact-list">${s.factLines
+        .map((line) => `<li>${formatRichText(line)}</li>`)
+        .join('')}</ul>`;
+
+      ui.prologueStage.innerHTML = `
+        <div class="route-map-card">
+          <svg viewBox="0 0 680 350" width="100%" style="display:block;border-radius:18px;background:linear-gradient(180deg,#BCE4F0 0%,#9BD0E2 100%);border:2px solid #8BB7C9;">
+            <!-- Pastel Eurasia, Europe, Africa-tip, Korean Peninsula & Alaska -->
+            <!-- Europe & Eurasia Mainland -->
+            <path d="M85 110 Q145 86 245 78 Q365 68 485 78 Q575 88 618 118 Q585 148 565 186 Q530 222 548 258 L528 265 Q505 245 480 260 Q430 282 370 278 Q325 292 278 272 Q235 282 185 270 Q130 264 95 235 Q70 185 85 110 Z" fill="#D5DFBF" stroke="#7A8A68" stroke-width="2.2"/>
+            <!-- Scandinavian Peninsula -->
+            <path d="M98 118 Q112 92 142 92 Q156 108 134 134 Z" fill="#C4D4AB" stroke="#7A8A68" stroke-width="2"/>
+            <!-- Korean Peninsula (Busan at tip) -->
+            <path d="M542 225 Q558 228 566 254 Q556 266 546 258 Q536 242 542 225 Z" fill="#F2AA88" stroke="#8C5842" stroke-width="2"/>
+            <!-- Alaska / N. America Tip (East of Bering Strait) -->
+            <path d="M640 82 L680 76 L680 154 Q650 144 636 122 Q634 98 640 82 Z" fill="#E0DEC0" stroke="#87846C" stroke-width="2"/>
+            <!-- Arctic Pack Ice & Svalbard Sea Ice Zone -->
+            <ellipse cx="145" cy="64" rx="56" ry="22" fill="#F4FAFD" stroke="#90C2D6" stroke-width="2"/>
+            <ellipse cx="330" cy="42" rx="135" ry="22" fill="#ECF7FC" stroke="#9CC9DB" stroke-width="1.8" opacity="0.9"/>
+            <circle cx="122" cy="74" r="7" fill="#D94B43" stroke="#FFF" stroke-width="2"/>
+            <text x="122" y="55" text-anchor="middle" fill="#2A4B63" font-size="10.5" font-weight="bold">③ 스발바르 뉘올레순 · 해빙</text>
+
+            <!-- Arctic Circle 66°33'N Boundary Line -->
+            <path d="M10 112 Q340 82 670 114" fill="none" stroke="#6E5AA8" stroke-width="2.2" stroke-dasharray="6 5"/>
+            <rect x="266" y="83" width="166" height="19" rx="9" fill="rgba(255,253,245,0.9)" stroke="#7F6CB8" stroke-width="1.3"/>
+            <text x="349" y="96" text-anchor="middle" fill="#524088" font-size="9.5" font-weight="bold">북위 66° 33′ 북극권 경계선</text>
+
+            <!-- Traditional Southern Suez Route (Gray Dashed) -->
+            <path d="M558 264 Q495 322 365 328 Q230 330 145 268 Q82 224 92 150" fill="none" stroke="#7E8C95" stroke-width="3" stroke-dasharray="7 5"/>
+            <rect x="238" y="316" width="212" height="20" rx="10" fill="rgba(255,253,245,0.92)" stroke="#8A98A1" stroke-width="1.3"/>
+            <text x="344" y="329" text-anchor="middle" fill="#56636B" font-size="9.5" font-weight="bold">남방항로 (수에즈 운하 경유 · 약 20,000 km)</text>
+
+            <!-- Arctic Northeast Passage Route (Solid Red/Gold) -->
+            <path id="arcticRouteLine" d="M562 262 Q616 205 618 120 Q560 66 390 64 Q225 62 122 74" fill="none" stroke="#D94B43" stroke-width="4.4" stroke-linecap="round"/>
+            <path d="M562 262 Q616 205 618 120 Q560 66 390 64 Q225 62 122 74" fill="none" stroke="#F7CE65" stroke-width="1.8" stroke-linecap="round"/>
+
+            <!-- Waypoint Labels & Markers -->
+            <circle cx="562" cy="262" r="7" fill="#F29559" stroke="#FFF" stroke-width="2"/>
+            <text x="518" y="284" text-anchor="middle" fill="#7D331E" font-size="10.5" font-weight="bold">① 대한민국 부산항</text>
+
+            <circle cx="618" cy="120" r="7" fill="#7F6CB8" stroke="#FFF" stroke-width="2"/>
+            <text x="585" y="138" text-anchor="middle" fill="#463675" font-size="10" font-weight="bold">② 베링 해협</text>
+
+            <rect x="280" y="54" width="194" height="20" rx="10" fill="#FFF7E2" stroke="#D94B43" stroke-width="1.5"/>
+            <text x="377" y="67" text-anchor="middle" fill="#B5372E" font-size="9.8" font-weight="bold">북극항로 (약 13,000 km · 30% 단축!)</text>
+
+            <!-- Animated Araon Ship Marker -->
+            <g id="prologueShipMarker" transform="translate(${shipX}, ${shipY})">
+              <circle cx="0" cy="0" r="14" fill="rgba(255, 252, 236, 0.92)" stroke="#D94B43" stroke-width="2.5"/>
+              <text x="0" y="4.5" text-anchor="middle" font-size="14">🚢</text>
+            </g>
+          </svg>
+          <div class="route-map-legend">
+            <span class="legend-pill"><span style="color:#D94B43;">━━━</span> 북극항로 (북동항로 · 단축)</span>
+            <span class="legend-pill"><span style="color:#7E8C95;">- - -</span> 기존 남방항로 (수에즈 경유)</span>
+            <span class="legend-pill"><span style="color:#6E5AA8;">- - -</span> 북위 66° 33′ 북극권</span>
+          </div>
+        </div>
+
+        <div class="voyage-log-card">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+            <span class="voyage-stop-kicker">${s.kicker}</span>
+            <button type="button" id="prologueSpeakCardBtn" class="dialogue-speak-btn" title="항해 일지 듣기">🔊 일지 듣기</button>
+          </div>
+          <h3>${s.title}</h3>
+          <div class="voyage-fact-box" id="prologueFactBox">${factHtml}</div>
+          <div class="quiz-box" style="margin-bottom:4px;">
+            <div class="quiz-question" style="font-size:0.94rem;">${s.question}</div>
+            <div class="quiz-options">
+              ${s.options
+                .map(
+                  (o, idx) =>
+                    `<button type="button" class="quiz-option-btn ${quizSolved && o.correct ? 'correct' : ''}" data-pidx="${idx}" ${quizSolved ? 'disabled' : ''}>${o.text}</button>`
+                )
+                .join('')}
+            </div>
+          </div>
+          <div class="mg-feedback" id="prologueQuizMsg" style="margin-bottom:4px;">
+            ${quizSolved ? `🎉 ${s.correctNote}` : '안내를 읽고 정답을 골라 다음 항로로 출항해 보세요!'}
+          </div>
+          <button type="button" id="prologueNextBtn" class="primary-cta" ${quizSolved ? '' : 'disabled'}>
+            ${s.nextLabel}
+          </button>
+        </div>
+      `;
+
+      const factSpeechText = s.factLines.join(' ');
+      if (!quizSolved) {
+        tts.speak(`${s.title}. ${factSpeechText}`);
+      }
+      const speakCardBtn = document.getElementById('prologueSpeakCardBtn');
+      if (speakCardBtn) {
+        speakCardBtn.addEventListener('click', () => {
+          sound.unlock();
+          tts.speak(`${s.title}. ${factSpeechText}`, true);
+        });
+      }
+
+      // Smoothly animate mini ship icon to current stop waypoint
+      if (animRaf) cancelAnimationFrame(animRaf);
+      const marker = document.getElementById('prologueShipMarker');
+      const startX = shipX;
+      const startY = shipY;
+      const startT = performance.now();
+      function slideShip(now) {
+        const prog = Math.min(1, (now - startT) / 750);
+        const ease = 1 - Math.pow(1 - prog, 3);
+        shipX = startX + (targetX - startX) * ease;
+        shipY = startY + (targetY - startY) * ease;
+        if (marker) marker.setAttribute('transform', `translate(${shipX.toFixed(1)}, ${shipY.toFixed(1)})`);
+        if (prog < 1) animRaf = requestAnimationFrame(slideShip);
+      }
+      animRaf = requestAnimationFrame(slideShip);
+
+      if (!quizSolved) {
+        cleanupPrologueQuiz = attachGuardedQuiz({
+          buttons: Array.from(ui.prologueStage.querySelectorAll('.quiz-option-btn')),
+          options: s.options,
+          msgEl: document.getElementById('prologueQuizMsg'),
+          clueContainer: document.getElementById('prologueFactBox'),
+          defaultWrongMsg: '항해 일지의 노란 단서를 확인해 보세요!',
+          onCorrect: () => {
+            quizSolved = true;
+            state.prologueCards[s.cardKey] = true;
+            sound.playChime();
+            renderPrologueStage();
+          },
+        });
+      }
+
+      document.getElementById('prologueNextBtn').addEventListener('click', () => {
+        if (!quizSolved) return;
+        if (cleanupPrologueQuiz) {
+          cleanupPrologueQuiz();
+          cleanupPrologueQuiz = null;
+        }
+        tts.stop();
+        sound.playShipHorn();
+        if (stopIdx < stops.length - 1) {
+          stopIdx++;
+          quizSolved = false;
+          renderPrologueStage();
+        } else {
+          if (animRaf) cancelAnimationFrame(animRaf);
+          ui.prologueOverlay.classList.add('hidden');
+          startIntroVoyage();
+        }
+      });
+    }
+
+    renderPrologueStage();
+    sound.playShipHorn();
+  }
+
   function finishIntroVoyage() {
     state.mode = 'explore';
     state.started = true;
     state.keys.clear();
+    ui.prologueOverlay.classList.add('hidden');
     ui.introOverlay.classList.add('hidden');
     ui.welcomeModal.classList.add('hidden');
     setExploreHudVisible(true);
@@ -4764,7 +6151,7 @@
       ui.welcomeModal.classList.add('hidden');
       return;
     }
-    startIntroVoyage();
+    startRoutePrologue();
   }
 
   setExploreHudVisible(false);
@@ -4802,6 +6189,20 @@
     sound.unlock();
     if (state.mode === 'indoor') exitDasanIndoor();
   });
+  ui.prologueSkipBtn.addEventListener('click', () => {
+    sound.unlock();
+    tts.stop();
+    ui.prologueOverlay.classList.add('hidden');
+    startIntroVoyage();
+  });
+  ui.prologueTtsBtn.addEventListener('click', () => {
+    sound.unlock();
+    const on = tts.toggle();
+    if (on && state.mode === 'prologue') {
+      const cardText = ui.prologueStage.querySelector('.voyage-fact-box')?.innerText || '';
+      if (cardText) tts.speak(cardText, true);
+    }
+  });
   ui.introSkipBtn.addEventListener('click', () => {
     sound.unlock();
     finishIntroVoyage();
@@ -4828,9 +6229,18 @@
   bindSteerBtn(ui.introRightBtn, 1);
 
   ui.dialogueBox.addEventListener('click', (e) => {
-    if (e.target === ui.dialogueActionBtn) return;
+    if (e.target === ui.dialogueActionBtn || e.target === ui.dialogueSpeakBtn) return;
     sound.unlock();
     advanceDialogue();
+  });
+
+  ui.dialogueSpeakBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    sound.unlock();
+    const d = state.dialogue;
+    if (d.active && d.pages[d.pageIdx]) {
+      tts.speak(d.pages[d.pageIdx], true);
+    }
   });
 
   ui.portraitFrame.addEventListener('click', (e) => {
@@ -4917,6 +6327,15 @@
     ui.soundOnIcon.classList.toggle('hidden', !on);
     ui.soundOffIcon.classList.toggle('hidden', on);
   });
+
+  ui.ttsBtn.addEventListener('click', () => {
+    sound.unlock();
+    const on = tts.toggle();
+    if (on && state.dialogue.active && state.dialogue.pages[state.dialogue.pageIdx]) {
+      tts.speak(state.dialogue.pages[state.dialogue.pageIdx], true);
+    }
+  });
+  tts.syncButtons();
 
   ui.openCertificateBtn.addEventListener('click', () => {
     sound.unlock();
@@ -5404,28 +6823,30 @@
       }
     }
 
-    const fox = NPCS.find((n) => n.id === 'fox');
-    if (fox) {
-      const dPlayer = Math.hypot(player.x - fox.x, player.y - fox.y);
-      const talking = state.dialogue.active && state.dialogue.npc === fox;
+    for (const patrollerId of ['fox', 'reindeer']) {
+      const npc = NPCS.find((n) => n.id === patrollerId);
+      if (!npc || !npc.patrolPoints) continue;
+      const dPlayer = Math.hypot(player.x - npc.x, player.y - npc.y);
+      const talking = state.dialogue.active && state.dialogue.npc === npc;
       if (dPlayer > 115 && !talking) {
-        const target = fox.patrolPoints[fox.patrolIdx];
-        const dx = target.x - fox.x;
-        const dy = target.y - fox.y;
+        const target = npc.patrolPoints[npc.patrolIdx];
+        const dx = target.x - npc.x;
+        const dy = target.y - npc.y;
         const dist = Math.hypot(dx, dy);
         if (dist < 6) {
-          fox.patrolTimer += dt;
-          if (fox.patrolTimer > 1.2) {
-            fox.patrolTimer = 0;
-            fox.patrolIdx = (fox.patrolIdx + 1) % fox.patrolPoints.length;
+          npc.patrolTimer += dt;
+          if (npc.patrolTimer > 1.2) {
+            npc.patrolTimer = 0;
+            npc.patrolIdx = (npc.patrolIdx + 1) % npc.patrolPoints.length;
           }
         } else {
-          fox.x += (dx / dist) * 52 * dt;
-          fox.y += (dy / dist) * 52 * dt;
-          fox.facing = dx >= 0 ? 1 : -1;
+          const spd = npc.patrolSpeed || 52;
+          npc.x += (dx / dist) * spd * dt;
+          npc.y += (dy / dist) * spd * dt;
+          npc.facing = dx >= 0 ? 1 : -1;
         }
       } else {
-        fox.facing = player.x >= fox.x ? 1 : -1;
+        npc.facing = player.x >= npc.x ? 1 : -1;
       }
     }
   }
@@ -5662,7 +7083,7 @@
       ctx.fillStyle = INK;
       ctx.font = 'bold 16px "Jua", "Noto Sans KR", sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText('🇰🇷 뉘올레순 다산과학기지 선착장', w * 0.5, landY - 22);
+      ctx.fillText('🇰🇷 뉘올레순(니알슨) 연구 항구', w * 0.5, landY - 22);
     }
 
     // 5. Water Splashes
@@ -6895,6 +8316,11 @@
     else if (npc.id === 'patternedGround') drawPatternedGround(npc);
     else if (npc.id === 'bedroomWindow') drawBedroomWindow(npc);
     else if (npc.id === 'rooftopDome') drawRooftopDomeHatch(npc);
+    else if (npc.id === 'vlbiDish') drawVlbiDish(npc);
+    else if (npc.id === 'radiosondeSpot') drawRadiosondeSpot(npc);
+    else if (npc.id === 'triopsPool') drawTriopsPool(npc);
+    else if (npc.id === 'fossilStream') drawFossilStream(npc);
+    else if (npc.id === 'reindeer') drawReindeer(npc);
 
     const floatY =
       npc.id === 'tern'
@@ -6913,7 +8339,15 @@
           ? !state.phenomena.aurora
           : npc.missionId === 'seaIceViewer'
             ? !state.research.indoorItems.seaIceMonitor
-            : Boolean(state.research[npc.missionId] && !state.research[npc.missionId].done));
+            : npc.missionId === 'vlbiObservatory'
+              ? !state.research.dasanJunior.vlbi
+              : npc.missionId === 'radiosondeLaunch'
+                ? !state.research.dasanJunior.radiosonde
+                : npc.missionId === 'triopsInspect'
+                  ? !state.research.dasanJunior.triops
+                  : npc.missionId === 'fossilInspect'
+                    ? !state.research.dasanJunior.fossilStream
+                    : Boolean(state.research[npc.missionId] && !state.research[npc.missionId].done));
 
     if (isNear) {
       ctx.fillStyle = '#FFF9EB';
@@ -7918,7 +9352,223 @@
     ctx.fillStyle = '#525A44';
     ctx.font = 'bold 11px "Noto Sans KR", sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('⬡ 구조토', 0, 26);
+    ctx.fillText('🪨 구조토', 0, 26);
+    ctx.restore();
+  }
+
+  function drawVlbiDish(npc) {
+    ctx.save();
+    ctx.translate(npc.x, npc.y);
+    ctx.fillStyle = 'rgba(110, 145, 175, 0.25)';
+    ctx.beginPath();
+    ctx.ellipse(2, 6, 26, 10, 0, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Base pedestal
+    ctx.fillStyle = '#738593';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 2;
+    drawRoundedRect(-12, -24, 24, 28, 5);
+    ctx.fill();
+    ctx.stroke();
+
+    // Rotating dish bowl
+    const tilt = Math.sin(state.time * 0.7) * 0.14;
+    ctx.save();
+    ctx.translate(0, -32);
+    ctx.rotate(-0.32 + tilt);
+    ctx.fillStyle = '#F7FAFC';
+    ctx.strokeStyle = '#4A6B82';
+    ctx.lineWidth = 2.2;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, 24, 13, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    ctx.strokeStyle = '#D95D4E';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.lineTo(12, -16);
+    ctx.stroke();
+    ctx.fillStyle = '#E8B84B';
+    ctx.beginPath();
+    ctx.arc(13, -17, 3.2, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    ctx.fillStyle = '#36546C';
+    ctx.font = 'bold 10px "Noto Sans KR", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('📡 VLBI 망원경', 0, 21);
+    ctx.restore();
+  }
+
+  function drawRadiosondeSpot(npc) {
+    ctx.save();
+    ctx.translate(npc.x, npc.y);
+    ctx.fillStyle = 'rgba(110, 145, 175, 0.22)';
+    ctx.beginPath();
+    ctx.ellipse(0, 4, 20, 8, 0, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Pad
+    ctx.fillStyle = '#B7C4CE';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 1.8;
+    drawRoundedRect(-16, -6, 32, 12, 4);
+    ctx.fill();
+    ctx.stroke();
+
+    // Floating tethered weather balloon
+    const bob = Math.sin(state.time * 2.4) * 4;
+    ctx.strokeStyle = '#756F63';
+    ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    ctx.moveTo(0, -4);
+    ctx.lineTo(0, -36 + bob);
+    ctx.stroke();
+
+    // Orange sensor box
+    ctx.fillStyle = '#F29559';
+    ctx.strokeStyle = INK;
+    drawRoundedRect(-6, -24 + bob * 0.6, 12, 9, 2);
+    ctx.fill();
+    ctx.stroke();
+
+    // White balloon sphere
+    ctx.fillStyle = '#FFFDF9';
+    ctx.strokeStyle = '#6A8396';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.arc(0, -48 + bob, 14, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.fillStyle = '#36546C';
+    ctx.font = 'bold 10px "Noto Sans KR", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('🎈 라디오존데', 0, 20);
+    ctx.restore();
+  }
+
+  function drawTriopsPool(npc) {
+    ctx.save();
+    ctx.translate(npc.x, npc.y);
+    ctx.fillStyle = '#7BC4D9';
+    ctx.strokeStyle = '#4B8EA3';
+    ctx.lineWidth = 2.4;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, 32, 18, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+
+    // Swimming Triops tiny silhouettes
+    const swim = Math.sin(state.time * 2.6) * 6;
+    ctx.fillStyle = '#6B7A4A';
+    ctx.beginPath();
+    ctx.ellipse(-6 + swim * 0.5, -2, 6, 4, 0.2, 0, Math.PI * 2);
+    ctx.ellipse(10 - swim * 0.4, 4, 5, 3.5, -0.3, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.fillStyle = '#2B5B6E';
+    ctx.font = 'bold 10px "Noto Sans KR", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('🦐 트리옵스 웅덩이', 0, 31);
+    ctx.restore();
+  }
+
+  function drawFossilStream(npc) {
+    ctx.save();
+    ctx.translate(npc.x, npc.y);
+    // Rust-red hematite stream ribbon
+    ctx.fillStyle = '#C9654B';
+    ctx.strokeStyle = '#85402E';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.ellipse(-6, 6, 36, 13, -0.15, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+
+    // Fossil rock slab beside stream
+    ctx.fillStyle = '#A6A298';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.ellipse(18, -10, 18, 13, 0.1, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    // Ammonite spiral mark
+    ctx.strokeStyle = '#57554B';
+    ctx.lineWidth = 1.6;
+    ctx.beginPath();
+    ctx.arc(18, -10, 6, 0, Math.PI * 1.6);
+    ctx.stroke();
+
+    ctx.fillStyle = '#6D3526';
+    ctx.font = 'bold 10px "Noto Sans KR", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('🪨 적철석·화석', 4, 32);
+    ctx.restore();
+  }
+
+  function drawReindeer(npc) {
+    const winter = state.season === 'polarNight';
+    const coat = winter ? '#F4F1EA' : '#C9B192';
+    const mane = winter ? '#FFFFFF' : '#EFE7D6';
+    const face = npc.facing || 1;
+    ctx.save();
+    ctx.translate(npc.x, npc.y);
+
+    // Shadow
+    ctx.fillStyle = 'rgba(100, 118, 95, 0.25)';
+    ctx.beginPath();
+    ctx.ellipse(0, 8, 22, 9, 0, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.scale(face, 1);
+    // Body
+    ctx.fillStyle = coat;
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 2.2;
+    ctx.beginPath();
+    ctx.ellipse(-2, -12, 20, 13, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+
+    // Fluffy chest
+    ctx.fillStyle = mane;
+    ctx.beginPath();
+    ctx.ellipse(10, -14, 9, 10, 0.2, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Head
+    ctx.fillStyle = coat;
+    ctx.beginPath();
+    ctx.ellipse(14, -28, 11, 9, -0.1, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+
+    // Antlers
+    ctx.strokeStyle = '#8C6D46';
+    ctx.lineWidth = 2.4;
+    ctx.beginPath();
+    ctx.moveTo(10, -35);
+    ctx.lineTo(4, -49);
+    ctx.moveTo(7, -42);
+    ctx.lineTo(13, -47);
+    ctx.moveTo(16, -35);
+    ctx.lineTo(20, -48);
+    ctx.stroke();
+
+    // Eye & Nose
+    ctx.fillStyle = '#3B362E';
+    ctx.beginPath();
+    ctx.arc(17, -29, 1.9, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.beginPath();
+    ctx.arc(24, -26, 2.5, 0, Math.PI * 2);
+    ctx.fill();
+
     ctx.restore();
   }
 
