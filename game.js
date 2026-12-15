@@ -478,21 +478,21 @@
     {
       id: 'seal',
       title: '⑤ 고리무늬물범 (Pusa hispida)',
-      sub: '해빙 숨구멍의 귀여운 주인공',
+      sub: '해빙 위 동그란 고리 무늬를 띤 귀여운 물범',
       portrait: 'seal',
-      photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ringedsealportrait.jpg?width=640',
-      searchQuery: '고리무늬물범 ringed seal 북극',
-      caption: '등에 동그란 고리 무늬가 있는 물범이에요. 두꺼운 얼음에 숨구멍을 뚫고 숨을 쉬며, 바닷속 북극대구와 크릴을 먹고 살아요.',
-      sourceNote: '사진 출처: Wikimedia Commons (Ringed seal portrait, NSF)',
+      photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pusa_hispida_hispida_NOAA_2.jpg?width=640',
+      searchQuery: '고리무늬물범 위키백과 ringed seal',
+      caption: '등에 동그란 고리 무늬가 있고 얼음 숨구멍을 뚫어 숨을 쉬는 고리무늬물범이에요! 앞지느러미 발톱으로 얼음을 긁어 숨구멍을 유지한답니다.',
+      sourceNote: '사진 출처: Wikimedia Commons (Pusa hispida hispida, NOAA)',
     },
     {
       id: 'fox',
-      title: '⑥ 북극여우 (Vulpes lagopus)',
-      sub: '스발바르 툰드라의 털갈이 명수',
+      title: '⑥ 북극여우 (여름 털 · 갈색)',
+      sub: '여름 툰드라의 바위·이끼색에 맞춘 갈색 여우 (극야 모드에선 하얀 여우!)',
       portrait: 'fox',
       photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Arctic_Fox_at_Svalbard.jpg?width=640',
-      searchQuery: '북극여우 스발바르 겨울 털',
-      caption: '겨울엔 눈처럼 새하얀 털로, 여름엔 이끼·바위색에 맞춘 갈색 털로 갈아입으며 툰드라에서 영리하게 살아가요!',
+      searchQuery: '북극여우 스발바르 여름 갈색 털',
+      caption: '눈이 녹은 여름 백야 시기에는 툰드라 이끼·흙과 비슷한 갈색 털로 갈아입어 천적의 눈을 피해 사냥한답니다! (겨울 극야·오로라 모드를 켜면 하얀 여우 사진을 볼 수 있어요!)',
       sourceNote: '사진 출처: Wikimedia Commons (Arctic Fox at Svalbard)',
     },
     {
@@ -735,9 +735,22 @@
       caption: '스발바르 제도에 사는 아담하고 통통한 야생 순록이에요! 짧은 다리로 툰드라를 걸어 다니며 여름엔 이끼를, 겨울엔 눈을 파헤쳐 지의류를 먹어요.',
       sourceNote: '사진 출처: Wikimedia Commons (Svalbard Reindeers in Tundra)',
     },
+    {
+      id: 'foxWinter',
+      title: '⑥ 북극여우 (겨울 털 · 하얀색)',
+      sub: '겨울 눈밭에 맞춰 새하얗게 변신한 북극여우 (여름 백야 모드에선 갈색 여우!)',
+      portrait: 'fox',
+      photoUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vulpes_lagopus_in_Iceland.jpg?width=640',
+      searchQuery: '북극여우 하얀 겨울 털 눈밭',
+      caption: '겨울 극야 시기에는 눈과 똑같은 새하얀 솜털로 갈아입어 체온을 지키고 눈에 띄지 않게 지낸답니다! (여름 백야 모드로 바꾸면 갈색 여우 사진을 볼 수 있어요!)',
+      sourceNote: '사진 출처: Wikimedia Commons (Vulpes lagopus winter white coat)',
+    },
   ];
 
   function getPhotoById(photoId) {
+    if (photoId === 'fox' && typeof state !== 'undefined' && state.season === 'polarNight') {
+      return EXTRA_ARCTIC_PHOTOS.find((item) => item.id === 'foxWinter') || REAL_ARCTIC_PHOTOS.find((item) => item.id === 'fox');
+    }
     return (
       REAL_ARCTIC_PHOTOS.find((item) => item.id === photoId) ||
       EXTRA_ARCTIC_PHOTOS.find((item) => item.id === photoId) ||
@@ -1238,6 +1251,7 @@
       missionAction: { id: 'permafrost', label: '영구동토층 토양 코어 시추 시작!' },
       lines: [
         '콩콩! 난 겨울엔 하얗고 여름엔 갈색 털로 변하는 [[북극여우]]야!',
+        '상단에서 [[겨울 극야·오로라]]를 선택하면 [[하얀 내 모습]]과 실제 겨울 사진도 만날 수 있어!',
         '툰드라 땅 아래엔 수천 년간 얼어 있는 [[영구동토층]]이 있어.',
         '땅이 녹아 나오는 [[메탄가스]] 수치를 드릴로 시추해 측정해 볼래?',
       ],
@@ -2186,8 +2200,9 @@
   }
 
   function openEndingModal() {
-    ui.endingPhotoAlbum.innerHTML = REAL_ARCTIC_PHOTOS.map(
-      (p) => `
+    ui.endingPhotoAlbum.innerHTML = REAL_ARCTIC_PHOTOS.map((raw) => {
+      const p = getPhotoById(raw.id) || raw;
+      return `
       <div class="album-card">
         <div class="album-card-head">
           <div class="album-mini-illu">${PORTRAITS[p.portrait]}</div>
@@ -2199,8 +2214,8 @@
         ${renderRealPhotoHtml(p)}
         <p class="album-card-caption">${p.caption}</p>
       </div>
-    `
-    ).join('');
+    `;
+    }).join('');
     attachPhotoFallbacks(ui.endingPhotoAlbum);
     updatePledgePreview();
     ui.completeModal.classList.remove('hidden');
@@ -2378,8 +2393,9 @@
     if (tab === 'gallery') {
       ui.journalContent.innerHTML = `
         <div class="enc-grid">
-          ${REAL_ARCTIC_PHOTOS.map(
-            (p) => `
+          ${REAL_ARCTIC_PHOTOS.map((raw) => {
+            const p = getPhotoById(raw.id) || raw;
+            return `
             <div class="journal-entry">
               <div class="journal-entry-head">
                 <div class="journal-thumb">${PORTRAITS[p.portrait]}</div>
@@ -2390,10 +2406,10 @@
               </div>
               ${renderRealPhotoHtml(p)}
               <p class="journal-entry-fact">${p.caption}</p>
-              <button type="button" class="compare-photo-btn" data-photoid="${p.id}">🔍 일러스트 비교 상세 보기</button>
+              <button type="button" class="compare-photo-btn" data-photoid="${raw.id}">🔍 일러스트 비교 상세 보기</button>
             </div>
-          `
-          ).join('')}
+          `;
+          }).join('')}
         </div>
       `;
       attachPhotoFallbacks(ui.journalContent);
@@ -9526,6 +9542,9 @@
   }
 
   function drawArcticFox(npc) {
+    const summerCoat = state.season === 'midnightSun';
+    const foxMain = summerCoat ? '#BFB29B' : '#FFFDF8';
+    const foxFar = summerCoat ? '#A69880' : '#E8E3D8';
     const stride = npc.isMoving ? Math.sin(npc.walkCycle || 0) * 0.34 : 0;
     const bounce = npc.isMoving ? Math.abs(Math.sin(npc.walkCycle || 0)) * 2.2 : Math.sin(state.time * 2.6) * 0.7;
     const dir = npc.facing || 1;
@@ -9543,8 +9562,8 @@
     // Far-side legs (drawn behind body)
     drawQuadrupedLegs({
       legs: [
-        { x: -8, swing: stride, fill: '#E8E3D8' },
-        { x: 6, swing: -stride, fill: '#E8E3D8' },
+        { x: -8, swing: stride, fill: foxFar },
+        { x: 6, swing: -stride, fill: foxFar },
       ],
       hipY: -10 - bounce * 0.4,
       footY: 6,
@@ -9555,7 +9574,7 @@
     // Fluffy tail + torso
     ctx.save();
     ctx.translate(0, -bounce);
-    ctx.fillStyle = '#FFFDF8';
+    ctx.fillStyle = foxMain;
     ctx.strokeStyle = INK;
     ctx.lineWidth = 2;
     ctx.beginPath();
@@ -9598,8 +9617,8 @@
     // Near-side legs (drawn in front of body)
     drawQuadrupedLegs({
       legs: [
-        { x: -11, swing: -stride, fill: '#FFFDF8' },
-        { x: 9, swing: stride, fill: '#FFFDF8' },
+        { x: -11, swing: -stride, fill: foxMain },
+        { x: 9, swing: stride, fill: foxMain },
       ],
       hipY: -11 - bounce * 0.4,
       footY: 7,
