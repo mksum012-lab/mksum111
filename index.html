@@ -7,12 +7,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=365" />
 </head>
 <body>
   <div id="game-wrapper">
-    <!-- 2.5D Top-down Canvas -->
-    <canvas id="gameCanvas" aria-label="북극 탐험 2.5D 게임 화면"></canvas>
+    <!-- 3D Low-Poly Arctic World Canvas -->
+    <canvas id="gameCanvas" aria-label="북극 탐험 3D 게임 화면"></canvas>
 
     <!-- Busan-to-Arctic Route Prologue Overlay -->
     <section id="prologueOverlay" class="prologue-overlay hidden" aria-label="부산 출발 북극항로 항해 프롤로그">
@@ -102,6 +102,10 @@
           <span class="count-pill" id="progressCount">0 / 7 미션</span>
         </button>
 
+        <button type="button" id="hudCertificateBtn" class="hud-btn hud-cert-btn" disabled title="연구 미션 7종과 계절 퀴즈 2종을 모두 완료하면 수료증을 발급할 수 있어요!">
+          🔒 수료증 (0/9)
+        </button>
+
         <button type="button" id="ttsBtn" class="hud-btn tts-pill active" aria-pressed="true" aria-label="음성 낭독 켜기 또는 끄기" title="음성 낭독 켜기/끄기">
           🔊 낭독 ON
         </button>
@@ -176,11 +180,19 @@
       </div>
     </section>
 
-    <!-- Bottom Controls Hint -->
+    <!-- Bottom Controls Hint + 3D Camera Pills -->
     <footer id="controlsBar" class="controls-bar">
-      <span><strong>이동:</strong> 방향키 / WASD / 화면 클릭·터치</span>
+      <span><strong>이동:</strong> WASD / 방향키 / 바닥 클릭</span>
       <span class="sep">·</span>
-      <span><strong>대화·미션:</strong> 캐릭터·연구 지점 가까이에서 Space / 클릭</span>
+      <span><strong>상호작용:</strong> Space / 오브젝트 클릭</span>
+      <span class="sep">·</span>
+      <span class="cam-pill-group">
+        <button type="button" id="camYawLeftBtn" class="cam-mini-btn" title="카메라 왼쪽 45° 회전 (Q / 우클릭 드래그)">↺ 45°(Q)</button>
+        <button type="button" id="camYawRightBtn" class="cam-mini-btn" title="카메라 오른쪽 45° 회전 (E / 우클릭 드래그)">(E)45° ↻</button>
+        <button type="button" id="camResetBtn" class="cam-mini-btn" title="정면 기본 시점으로 복귀 (R)">🧭 정면(R)</button>
+        <button type="button" id="camZoomInBtn" class="cam-mini-btn" title="확대 (마우스 휠)">🔍+</button>
+        <button type="button" id="camZoomOutBtn" class="cam-mini-btn" title="축소 (마우스 휠)">🔍-</button>
+      </span>
     </footer>
 
     <!-- Welcome Start Card -->
@@ -195,9 +207,9 @@
           친구들과 함께 <strong>7가지 북극 연구 미션</strong>을 수행하고 탐험 도감을 완성해 줄래?
         </p>
         <div class="welcome-controls">
-          <div class="ctrl-chip">⌨️ <strong>WASD / 방향키</strong> 또는 <strong>마우스 클릭</strong>으로 이동해요</div>
-          <div class="ctrl-chip">🔬 반짝이는 <strong>연구 지점 & 친구들</strong>에게 다가가 <strong>Space / 클릭</strong>!</div>
-          <div class="ctrl-chip">🐻‍❄️ 북극곰은 꼭 <strong>100m 안전 거리</strong> 밖에서 망원경으로 관찰해요!</div>
+          <div class="ctrl-chip">⌨️ <strong>WASD / 방향키</strong> 또는 <strong>3D 바닥 클릭</strong>으로 자유롭게 이동해요</div>
+          <div class="ctrl-chip">🎥 <strong>Q/E · 우클릭 드래그</strong>로 <strong>360° 자유 회전</strong>, <strong>휠</strong> 확대·축소, <strong>R</strong> 정면 복귀!</div>
+          <div class="ctrl-chip">🔬 노란·하늘·보라 <strong>원형 표시 지점</strong>에 다가가 <strong>Space / 클릭</strong>!</div>
         </div>
         <button type="button" id="startBtn" class="primary-cta">북극 탐험 출발하기!</button>
       </div>
@@ -226,10 +238,7 @@
             <span class="journal-kicker">KOPRI ARCTIC ENCYCLOPEDIA</span>
             <h2 id="journalTitle">북극 탐험 도감</h2>
           </div>
-          <div style="display:flex;align-items:center;gap:8px;">
-            <button type="button" id="openCertificateBtn" class="secondary-cta cert-mini-btn" title="수료증 및 실제 사진 앨범 열기">🎓 수료증·앨범</button>
-            <button type="button" id="closeJournalBtn" class="close-circle-btn" aria-label="도감 닫기">✕</button>
-          </div>
+          <button type="button" id="closeJournalBtn" class="close-circle-btn" aria-label="도감 닫기">✕</button>
         </div>
 
         <div class="enc-progress-wrap">
@@ -242,12 +251,17 @@
           </div>
         </div>
 
+        <button type="button" id="openCertificateBtn" class="cert-launch-btn" disabled>
+          🔒 수료증 · 현장 사진 앨범 발급 (모든 연구 미션 7 + 계절 퀴즈 2 완료 시 해금 · 현재 0 / 9)
+        </button>
+
         <div class="enc-tabs" role="tablist">
           <button type="button" class="enc-tab active" data-tab="missions">📋 7대 연구 미션</button>
           <button type="button" class="enc-tab" data-tab="arcticBasics">🧭 북극 기초·항로</button>
           <button type="button" class="enc-tab" data-tab="phenomena">🌌 북극 자연현상</button>
           <button type="button" class="enc-tab" data-tab="indoorLab">🏠 다산기지 실내</button>
-          <button type="button" class="enc-tab" data-tab="iceSoil">🧊 빙하·영구동토</button>
+          <button type="button" class="enc-tab" data-tab="outdoorBase">📡 기지 실외·관측</button>
+          <button type="button" class="enc-tab" data-tab="iceSoil">🧊 빙하·동토·지질</button>
           <button type="button" class="enc-tab" data-tab="marine">🐟 바다 생물</button>
           <button type="button" class="enc-tab" data-tab="tundraBear">🌸 툰드라·극지동물</button>
           <button type="button" class="enc-tab" data-tab="gallery">📸 실제 현장 사진 (10종)</button>
@@ -299,6 +313,8 @@
     </div>
   </div>
 
-  <script src="game.js"></script>
+  <script src="lib/three.min.js?v=365"></script>
+  <script src="world3d.js?v=365"></script>
+  <script src="game.js?v=365"></script>
 </body>
 </html>
